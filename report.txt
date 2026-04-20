@@ -1,0 +1,933 @@
+Excel Records Report
+
+📁 Folder: ANDAMAN & NICOBAR ISLANDS
+  📄 ANDAMANS.xlsx → 182 records
+  📄 MIDDLE AND NORTH ANDAMANS.xlsx → 188 records
+  📄 NICOBARS.xlsx → 57 records
+📂 Folder "ANDAMAN & NICOBAR ISLANDS" Total → 427 records
+
+📁 Folder: ANDHRA PRADESH
+  📄 ANAKAPALLI.xlsx → 2338 records
+  📄 ANANTAPUR.xlsx → 2905 records
+  📄 ANNAMAYYA.xlsx → 3358 records
+
+  📄 ASR.xlsx → 3151 records
+  📄 BAPATLA.xlsx → 2203 records
+  📄 CHITTOOR.xlsx → 3409 records
+  📄 EAST GODAVARI.xlsx → 1983 records
+  📄 ELURU.xlsx → 2835 records
+  📄 GUNTUR.xlsx → 2268 records
+  📄 KADAPA.xlsx → 3625 records
+  📄 KAKINADA.xlsx → 2375 records
+  📄 KONASEEMA.xlsx → 2480 records
+  📄 KRISHNA.xlsx → 2435 records
+  📄 KURNOOL.xlsx → 2725 records
+  📄 MANYAM.xlsx → 1992 records
+  📄 NANDYAL.xlsx → 2367 records
+  📄 NELLORE.xlsx → 4206 records
+  📄 NTR.xlsx → 2232 records
+  📄 PALNADU.xlsx → 2501 records
+  📄 PRAKASAM.xlsx → 3736 records
+  📄 SRI SATYASAI.xlsx → 2979 records
+  📄 SRIKAKULAM.xlsx → 3665 records
+  📄 TIRUPATI.xlsx → 3619 records
+  📄 VISAKHAPATNAM.xlsx → 1922 records
+  📄 VIZIANAGARAM.xlsx → 2788 records
+  📄 WEST GODAVARI.xlsx → 2366 records
+📂 Folder "ANDHRA PRADESH" Total → 72463 records
+
+📁 Folder: ARUNACHAL PRADESH
+  📄 ANJAW.xlsx → 95 records
+  📄 CAPITAL COMPLEX ITANAGAR.xlsx → 226 records
+  📄 CHANGLANG.xlsx → 363 records
+  📄 DIBANG VALLEY.xlsx → 31 records
+  📄 EAST KAMENG.xlsx → 252 records
+  📄 EAST SIANG.xlsx → 170 records
+  📄 KAMLE.xlsx → 127 records
+  📄 KRA DADI.xlsx → 161 records
+  📄 KURUNG KUMEY.xlsx → 189 records
+  📄 LEPA RADA.xlsx → 72 records
+  📄 LOHIT.xlsx → 107 records
+  📄 LONGDING.xlsx → 109 records
+  📄 LOWER DIBANG VALLEY.xlsx → 130 records
+  📄 LOWER SIANG.xlsx → 92 records
+  📄 LOWER SUBANSIRI.xlsx → 107 records
+  📄 NAMSAI.xlsx → 228 records
+  📄 PAKKE KESSANG.xlsx → 57 records
+  📄 PAPUM PARE.xlsx → 310 records
+  📄 SHI YOMI.xlsx → 44 records
+  📄 SIANG.xlsx → 141 records
+  📄 TAWANG.xlsx → 143 records
+  📄 TIRAP.xlsx → 162 records
+  📄 UPPER SIANG.xlsx → 134 records
+  📄 UPPER SUBANSIRI.xlsx → 279 records
+  📄 WEST KAMENG.xlsx → 237 records
+  📄 WEST SIANG.xlsx → 149 records
+📂 Folder "ARUNACHAL PRADESH" Total → 4115 records
+
+📁 Folder: ASSAM
+  📄 BAJALI.xlsx → 720 records
+  📄 BAKSA.xlsx → 1635 records
+  📄 BARPETA.xlsx → 3296 records
+  📄 BISWANATH.xlsx → 1632 records
+  📄 BONGAIGAON.xlsx → 1710 records
+  📄 CACHAR.xlsx → 3437 records
+  📄 CHARAIDEO.xlsx → 997 records
+  📄 CHIRANG.xlsx → 1442 records
+  📄 DARRANG.xlsx → 1914 records
+  📄 DHEMAJI.xlsx → 2508 records
+  📄 DHUBRI.xlsx → 3920 records
+  📄 DIBRUGARH.xlsx → 2436 records
+  📄 DIMA HASAO.xlsx → 1123 records
+  📄 GOALPARA.xlsx → 2747 records
+  📄 GOLAGHAT.xlsx → 2371 records
+  📄 HAILAKANDI.xlsx → 3442 records
+  📄 HOJAI.xlsx → 1421 records
+  📄 JORHAT.xlsx → 2128 records
+  📄 KAMRUP-METRO.xlsx → 1317 records
+  📄 KAMRUP-RURAL.xlsx → 3533 records
+  📄 KARBI ANGLONG.xlsx → 2011 records
+  📄 KARIMGANJ.xlsx → 3371 records
+  📄 KOKRAJHAR.xlsx → 3036 records
+  📄 LAKHIMPUR.xlsx → 3659 records
+  📄 MAJULI.xlsx → 991 records
+  📄 MORIGAON.xlsx → 2045 records
+  📄 NAGAON.xlsx → 3708 records
+  📄 NALBARI.xlsx → 1934 records
+  📄 SIBSAGAR.xlsx → 1887 records
+  📄 SONITPUR.xlsx → 1859 records
+  📄 SOUTH SALMARA-MANKACHAR.xlsx → 923 records
+  📄 TAMULPUR.xlsx → 1047 records
+  📄 TINSUKIA.xlsx → 2043 records
+  📄 UDALGURI.xlsx → 1971 records
+  📄 WEST KARBI ANGLONG.xlsx → 1131 records
+📂 Folder "ASSAM" Total → 75345 records
+
+📁 Folder: BIHAR
+  📄 ARARIA.xlsx → 2976 records
+  📄 ARWAL.xlsx → 893 records
+  📄 AURANGABAD (BIHAR).xlsx → 3027 records
+  📄 BANKA.xlsx → 2655 records
+  📄 BEGUSARAI.xlsx → 2440 records
+  📄 BHAGALPUR.xlsx → 2755 records
+  📄 BHOJPUR.xlsx → 3000 records
+  📄 BUXAR.xlsx → 1876 records
+  📄 DARBHANGA.xlsx → 3588 records
+  📄 GAYA.xlsx → 4783 records
+  📄 GOPALGANJ.xlsx → 2825 records
+  📄 JAMUI.xlsx → 2210 records
+  📄 JEHANABAD.xlsx → 1235 records
+  📄 KAIMUR (BHABUA).xlsx → 1685 records
+  📄 KATIHAR.xlsx → 2867 records
+  📄 KHAGARIA.xlsx → 1463 records
+  📄 KISHANGANJ.xlsx → 2175 records
+  📄 LAKHISARAI.xlsx → 1143 records
+  📄 MADHEPURA.xlsx → 2287 records
+  📄 MADHUBANI.xlsx → 4278 records
+  📄 MUNGER.xlsx → 1548 records
+  📄 MUZAFFARPUR.xlsx → 4560 records
+  📄 NALANDA.xlsx → 3647 records
+  📄 NAWADA.xlsx → 2589 records
+  📄 PASHCHIM CHAMPARAN.xlsx → 3903 records
+  📄 PATNA.xlsx → 5692 records
+  📄 PURBA CHAMPARAN.xlsx → 4748 records
+  📄 PURNIA.xlsx → 3252 records
+  📄 ROHTAS.xlsx → 3285 records
+  📄 SAHARSA.xlsx → 2023 records
+  📄 SAMASTIPUR.xlsx → 3805 records
+  📄 SARAN.xlsx → 3883 records
+  📄 SHEIKHPURA.xlsx → 759 records
+  📄 SHEOHAR.xlsx → 580 records
+  📄 SITAMARHI.xlsx → 3173 records
+  📄 SIWAN.xlsx → 3537 records
+  📄 SUPAUL.xlsx → 2671 records
+  📄 VAISHALI.xlsx → 3341 records
+📂 Folder "BIHAR" Total → 107157 records
+
+📁 Folder: CHANDIGARH
+  📄 CHANDIGARH.xlsx → 235 records
+📂 Folder "CHANDIGARH" Total → 235 records
+
+📁 Folder: CHHATTISGARH
+  📄 BALOD.xlsx → 1640 records
+  📄 BALODABAZAR.xlsx → 1875 records
+  📄 BALRAMPUR.xlsx → 2396 records
+  📄 BASTER.xlsx → 2558 records
+  📄 BEMETARA.xlsx → 1527 records
+  📄 BIJAPUR.xlsx → 1118 records
+  📄 BILASPUR.xlsx → 2686 records
+  📄 DANTEWADA.xlsx → 922 records
+  📄 DHAMTARI.xlsx → 1779 records
+  📄 DURG.xlsx → 1879 records
+  📄 GARIABAND.xlsx → 1698 records
+  📄 GOURELA PENDRA MARVAHI.xlsx → 996 records
+  📄 JANJGIR - CHAMPA.xlsx → 1918 records
+  📄 JASHPUR.xlsx → 2725 records
+  📄 KANKER.xlsx → 2651 records
+  📄 KAWARDHA.xlsx → 1922 records
+  📄 KHAIRAGARH-CHUIKHADAN-GANDAI.xlsx → 828 records
+  📄 KONDAGAON.xlsx → 2114 records
+  📄 KORBA.xlsx → 2561 records
+  📄 KORIYA.xlsx → 755 records
+  📄 MAHASAMUND.xlsx → 2307 records
+  📄 MANENDRAGARH-CHIRMIRI-BHARATPUR.xlsx → 1069 records
+  📄 MOHLA-MANPUR-CHOWKI.xlsx → 964 records
+  📄 MUNGELI.xlsx → 1367 records
+  📄 NARAYANPUR.xlsx → 646 records
+  📄 RAIGARH.xlsx → 2692 records
+  📄 RAIPUR.xlsx → 2679 records
+  📄 RAJNANDGAON.xlsx → 1623 records
+  📄 SAKTI.xlsx → 1574 records
+  📄 SARANGARH-BILAIGARH.xlsx → 1637 records
+  📄 SUKMA.xlsx → 1056 records
+  📄 SURAJPUR.xlsx → 2594 records
+  📄 SURGUJA.xlsx → 2455 records
+📂 Folder "CHHATTISGARH" Total → 59211 records
+
+📁 Folder: DADRA & NAGAR HAVELI AND DAMAN & DIU
+  📄 DADRA AND NAGAR HAVELI(DIST).xlsx → 363 records
+  📄 DAMAN (DIST).xlsx → 98 records
+  📄 DIU (DIST).xlsx → 54 records
+📂 Folder "DADRA & NAGAR HAVELI AND DAMAN & DIU" Total → 515 records
+
+📁 Folder: DELHI
+  📄 CENTRAL.xlsx → 237 records
+  📄 EAST.xlsx → 613 records
+  📄 NEW DELHI.xlsx → 86 records
+  📄 NORTH EAST I.xlsx → 446 records
+  📄 NORTH EAST II.xlsx → 457 records
+  📄 NORTH WEST A.xlsx → 571 records
+  📄 NORTH WEST B-I.xlsx → 413 records
+  📄 NORTH WEST B-II.xlsx → 277 records
+  📄 NORTH.xlsx → 368 records
+  📄 SOUTH EAST.xlsx → 550 records
+  📄 SOUTH WEST A.xlsx → 198 records
+  📄 SOUTH WEST B-I.xlsx → 316 records
+  📄 SOUTH WEST B-II.xlsx → 270 records
+  📄 SOUTH.xlsx → 363 records
+  📄 WEST A.xlsx → 282 records
+  📄 WEST B.xlsx → 576 records
+📂 Folder "DELHI" Total → 6023 records
+
+📁 Folder: GOA
+  📄 NORTH GOA.xlsx → 749 records
+  📄 SOUTH GOA.xlsx → 845 records
+📂 Folder "GOA" Total → 1594 records
+
+📁 Folder: GUJARAT
+  📄 AHMEDABAD.xlsx → 4481 records
+  📄 AMRELI.xlsx → 1385 records
+  📄 ANAND.xlsx → 1709 records
+  📄 ARAVALLI.xlsx → 1725 records
+  📄 BANAS KANTHA.xlsx → 3586 records
+  📄 BHARUCH.xlsx → 1507 records
+  📄 BHAVNAGAR.xlsx → 1754 records
+  📄 BOTAD.xlsx → 497 records
+  📄 CHHOTAUDEPUR.xlsx → 1536 records
+  📄 DEVBHOOMI DWARKA.xlsx → 994 records
+  📄 DOHAD.xlsx → 2374 records
+  📄 GANDHINAGAR.xlsx → 1473 records
+  📄 GIR SOMNATH.xlsx → 1128 records
+  📄 JAMNAGAR.xlsx → 1459 records
+  📄 JUNAGADH.xlsx → 1671 records
+  📄 KACHCHH.xlsx → 2665 records
+  📄 KHEDA.xlsx → 2059 records
+  📄 MAHESANA.xlsx → 1749 records
+  📄 MAHISAGAR.xlsx → 1605 records
+  📄 MORBI.xlsx → 1011 records
+  📄 NARMADA.xlsx → 926 records
+  📄 NAVSARI.xlsx → 1157 records
+  📄 PANCH MAHALS.xlsx → 1914 records
+  📄 PATAN.xlsx → 1270 records
+  📄 PORBANDAR.xlsx → 553 records
+  📄 RAJKOT.xlsx → 2988 records
+  📄 SABAR KANTHA.xlsx → 1879 records
+  📄 SURAT.xlsx → 3635 records
+  📄 SURENDRANAGAR.xlsx → 1522 records
+  📄 TAPI.xlsx → 1075 records
+  📄 THE DANGS.xlsx → 504 records
+  📄 VADODARA.xlsx → 2267 records
+  📄 VALSAD.xlsx → 1579 records
+📂 Folder "GUJARAT" Total → 57637 records
+
+📁 Folder: HARYANA
+  📄 AMBALA.xlsx → 1145 records
+  📄 BHIWANI.xlsx → 1232 records
+  📄 CHARKHI DADRI.xlsx → 547 records
+  📄 FARIDABAD.xlsx → 1616 records
+  📄 FATEHABAD.xlsx → 975 records
+  📄 GURUGRAM.xlsx → 1297 records
+  📄 HISAR.xlsx → 1689 records
+  📄 JHAJJAR.xlsx → 944 records
+  📄 JIND.xlsx → 1169 records
+  📄 KAITHAL.xlsx → 1015 records
+  📄 KARNAL.xlsx → 1400 records
+  📄 KURUKSHETRA.xlsx → 1161 records
+  📄 MAHENDRAGARH.xlsx → 1087 records
+  📄 NUH.xlsx → 1200 records
+  📄 PALWAL.xlsx → 1193 records
+  📄 PANCHKULA.xlsx → 605 records
+  📄 PANIPAT.xlsx → 1040 records
+  📄 REWARI.xlsx → 1012 records
+  📄 ROHTAK.xlsx → 848 records
+  📄 SIRSA.xlsx → 1237 records
+  📄 SONIPAT.xlsx → 1377 records
+  📄 YAMUNANAGAR.xlsx → 1361 records
+📂 Folder "HARYANA" Total → 25150 records
+
+📁 Folder: HIMACHAL PRADESH
+  📄 BILASPUR (H.P.).xlsx → 1062 records
+  📄 CHAMBA.xlsx → 1914 records
+  📄 HAMIRPUR (H.P.).xlsx → 996 records
+  📄 KANGRA.xlsx → 3247 records
+  📄 KINNAUR.xlsx → 316 records
+  📄 KULLU.xlsx → 1292 records
+  📄 LAHUL & SPITI.xlsx → 272 records
+  📄 MANDI.xlsx → 3023 records
+  📄 SHIMLA.xlsx → 2701 records
+  📄 SIRMAUR.xlsx → 1697 records
+  📄 SOLAN.xlsx → 1464 records
+  📄 UNA.xlsx → 948 records
+📂 Folder "HIMACHAL PRADESH" Total → 18932 records
+
+📁 Folder: JAMMU & KASHMIR
+  📄 ANANTNAG.xlsx → 2037 records
+  📄 BADGAM.xlsx → 1619 records
+  📄 BANDIPORA.xlsx → 947 records
+  📄 BARAMULA.xlsx → 2437 records
+  📄 DODA.xlsx → 1569 records
+  📄 GANDERBAL.xlsx → 731 records
+  📄 JAMMU.xlsx → 2568 records
+  📄 KATHUA.xlsx → 1854 records
+  📄 KISHTWAR.xlsx → 961 records
+  📄 KULGAM.xlsx → 1062 records
+  📄 KUPWARA.xlsx → 2221 records
+  📄 PULWAMA.xlsx → 1133 records
+  📄 PUNCH.xlsx → 1851 records
+  📄 RAJAURI.xlsx → 2137 records
+  📄 RAMBAN.xlsx → 1061 records
+  📄 REASI.xlsx → 1279 records
+  📄 SAMBA.xlsx → 738 records
+  📄 SHOPIAN.xlsx → 697 records
+  📄 SRINAGAR.xlsx → 1062 records
+  📄 UDHAMPUR.xlsx → 1836 records
+📂 Folder "JAMMU & KASHMIR" Total → 29800 records
+
+📁 Folder: JHARKHAND
+  📄 BOKARO.xlsx → 2467 records
+  📄 CHATRA.xlsx → 2142 records
+  📄 DEOGHAR.xlsx → 2431 records
+  📄 DHANBAD.xlsx → 2747 records
+  📄 DUMKA.xlsx → 2763 records
+  📄 GARHWA.xlsx → 1788 records
+  📄 GIRIDIH.xlsx → 4227 records
+  📄 GODDA.xlsx → 1994 records
+  📄 GUMLA.xlsx → 2087 records
+  📄 HAZARIBAG.xlsx → 2547 records
+  📄 JAMTARA.xlsx → 1240 records
+  📄 KHUNTI.xlsx → 1137 records
+  📄 KODARMA.xlsx → 1095 records
+  📄 LATEHAR.xlsx → 1403 records
+  📄 LOHARDAGA.xlsx → 809 records
+  📄 PAKAUR.xlsx → 1264 records
+  📄 PALAMU.xlsx → 3091 records
+  📄 PASHCHIMI SINGHBHUM.xlsx → 2490 records
+  📄 PURBI SINGHBHUM.xlsx → 2640 records
+  📄 RAMGARH.xlsx → 1117 records
+  📄 RANCHI.xlsx → 3837 records
+  📄 SAHIBGANJ.xlsx → 1622 records
+  📄 SARAIKELA-KHARSAWAN.xlsx → 1781 records
+  📄 SIMDEGA.xlsx → 1240 records
+📂 Folder "JHARKHAND" Total → 49959 records
+
+📁 Folder: KARNATAKA
+  📄 BAGALKOT.xlsx → 2519 records
+  📄 BALLARI.xlsx → 1502 records
+  📄 BELAGAVI CHIKKODI.xlsx → 3379 records
+  📄 BELAGAVI.xlsx → 2561 records
+  📄 BENGALURU RURAL.xlsx → 1726 records
+  📄 BENGALURU U NORTH.xlsx → 2975 records
+  📄 BENGALURU U SOUTH.xlsx → 4330 records
+  📄 BIDAR.xlsx → 3049 records
+  📄 CHAMARAJANAGARA.xlsx → 1298 records
+  📄 CHIKKABALLAPURA.xlsx → 2279 records
+  📄 CHIKKAMANGALURU.xlsx → 2248 records
+  📄 CHITRADURGA.xlsx → 2654 records
+  📄 DAKSHINA KANNADA.xlsx → 2309 records
+  📄 DAVANAGERE.xlsx → 2359 records
+  📄 DHARWAD.xlsx → 1814 records
+  📄 GADAG.xlsx → 1317 records
+  📄 HASSAN.xlsx → 3520 records
+  📄 HAVERI.xlsx → 2494 records
+  📄 KALBURGI.xlsx → 4251 records
+  📄 KODAGU.xlsx → 753 records
+  📄 KOLAR.xlsx → 2731 records
+  📄 KOPPAL.xlsx → 1773 records
+  📄 MANDYA.xlsx → 2739 records
+  📄 MYSURU.xlsx → 3589 records
+  📄 RAICHUR.xlsx → 2738 records
+  📄 RAMANAGARA.xlsx → 1992 records
+  📄 SHIVAMOGGA.xlsx → 2935 records
+  📄 TUMAKURU MADHUGIRI.xlsx → 1822 records
+  📄 TUMAKURU.xlsx → 3221 records
+  📄 UDUPI.xlsx → 1337 records
+  📄 UTTARA KANNADA SIRSI.xlsx → 1476 records
+  📄 UTTARA KANNADA.xlsx → 1357 records
+  📄 VIJAYANAGARA.xlsx → 1816 records
+  📄 VIJAYAPURA.xlsx → 3959 records
+  📄 YADAGIRI.xlsx → 1718 records
+📂 Folder "KARNATAKA" Total → 84540 records
+
+📁 Folder: KENDRIYA VIDYALAYA SANGHATHAN
+  📄 AGRA REGION.xlsx → 39 records
+  📄 AHMEDABAD REGION.xlsx → 48 records
+  📄 BENGALURU REGION.xlsx → 53 records
+  📄 BHOPAL REGION.xlsx → 68 records
+  📄 BHUBANESWAR REGION.xlsx → 76 records
+  📄 CHANDIGARH REGION.xlsx → 57 records
+  📄 CHENNAI REGION.xlsx → 52 records
+  📄 DEHRADUN REGION.xlsx → 46 records
+  📄 DELHI REGION.xlsx → 46 records
+  📄 ERNAKULAM REGION.xlsx → 40 records
+  📄 GURUGRAM REGION.xlsx → 61 records
+  📄 GUWAHATI REGION.xlsx → 42 records
+  📄 HYDERABAD REGION.xlsx → 73 records
+  📄 JABALPUR REGION.xlsx → 51 records
+  📄 JAIPUR REGION.xlsx → 78 records
+  📄 JAMMU REGION.xlsx → 41 records
+  📄 KOLKATA REGION.xlsx → 64 records
+  📄 LUCKNOW REGION.xlsx → 48 records
+  📄 MUMBAI REGION.xlsx → 65 records
+  📄 PATNA REGION.xlsx → 51 records
+  📄 RAIPUR REGION.xlsx → 37 records
+  📄 RANCHI REGION.xlsx → 41 records
+  📄 SILCHAR REGION.xlsx → 31 records
+  📄 TINSUKIA REGION.xlsx → 42 records
+  📄 VARANASI REGION.xlsx → 38 records
+📂 Folder "KENDRIYA VIDYALAYA SANGHATHAN" Total → 1288 records
+
+📁 Folder: KERALA
+  📄 ALAPPUZHA.xlsx → 1045 records
+  📄 ERNAKULAM.xlsx → 1438 records
+  📄 IDUKKI.xlsx → 730 records
+  📄 KANNUR.xlsx → 1666 records
+  📄 KASARAGOD.xlsx → 791 records
+  📄 KOLLAM.xlsx → 1309 records
+  📄 KOTTAYAM.xlsx → 1175 records
+  📄 KOZHIKODE.xlsx → 1684 records
+  📄 MALAPPURAM.xlsx → 1993 records
+  📄 PALAKKAD.xlsx → 1300 records
+  📄 PATHANAMTHITTA.xlsx → 938 records
+  📄 THIRUVANANTHAPURAM.xlsx → 1481 records
+  📄 THRISSUR.xlsx → 1293 records
+  📄 WAYANAD.xlsx → 436 records
+📂 Folder "KERALA" Total → 17279 records
+
+📁 Folder: LADAKH
+  📄 KARGIL.xlsx → 641 records
+  📄 LEH (LADAKH).xlsx → 444 records
+📂 Folder "LADAKH" Total → 1085 records
+
+📁 Folder: LAKSHADWEEP
+  📄 LAKSHADWEEP.xlsx → 43 records
+📂 Folder "LAKSHADWEEP" Total → 43 records
+
+📁 Folder: MADHYA PRADESH
+  📄 AGAR MALWA.xlsx → 1526 records
+  📄 ALIRAJPUR.xlsx → 2637 records
+  📄 ANUPPUR.xlsx → 1999 records
+  📄 ASHOKNAGAR.xlsx → 2082 records
+  📄 BALAGHAT.xlsx → 3796 records
+  📄 BARWANI.xlsx → 3678 records
+  📄 BETUL.xlsx → 3661 records
+  📄 BHIND.xlsx → 3892 records
+  📄 BHOPAL.xlsx → 3821 records
+  📄 BURHANPUR.xlsx → 1077 records
+  📄 CHHATARPUR.xlsx → 4141 records
+  📄 CHHINDWARA.xlsx → 4267 records
+  📄 DAMOH.xlsx → 2810 records
+  📄 DATIA.xlsx → 1836 records
+  📄 DEWAS.xlsx → 3641 records
+  📄 DHAR.xlsx → 5520 records
+  📄 DINDORI.xlsx → 2215 records
+  📄 GUNA.xlsx → 3255 records
+  📄 GWALIOR.xlsx → 4225 records
+  📄 HARDA.xlsx → 1186 records
+  📄 HOSHANGABAD.xlsx → 2516 records
+  📄 INDORE.xlsx → 5101 records
+  📄 JABALPUR.xlsx → 3781 records
+  📄 JHABUA.xlsx → 2952 records
+  📄 KATNI.xlsx → 2682 records
+  📄 KHANDWA.xlsx → 2333 records
+  📄 KHARGONE.xlsx → 4710 records
+  📄 MAIHAR.xlsx → 1738 records
+  📄 MANDLA.xlsx → 3183 records
+  📄 MANDSAUR.xlsx → 3052 records
+  📄 MAUGANJ.xlsx → 1788 records
+  📄 MORENA.xlsx → 4156 records
+  📄 NARSIMHAPUR.xlsx → 2338 records
+  📄 NEEMUCH.xlsx → 1920 records
+  📄 NIWARI.xlsx → 899 records
+  📄 PANDHURNA.xlsx → 711 records
+  📄 PANNA.xlsx → 3188 records
+  📄 RAISEN.xlsx → 3389 records
+  📄 RAJGARH.xlsx → 3940 records
+  📄 RATLAM.xlsx → 3119 records
+  📄 REWA.xlsx → 5036 records
+  📄 SAGAR.xlsx → 4595 records
+  📄 SATNA.xlsx → 3690 records
+  📄 SEHORE.xlsx → 3327 records
+  📄 SEONI.xlsx → 3705 records
+  📄 SHAHDOL.xlsx → 2758 records
+  📄 SHAJAPUR.xlsx → 2363 records
+  📄 SHEOPUR.xlsx → 1640 records
+  📄 SHIVPURI.xlsx → 4054 records
+  📄 SIDHI.xlsx → 3269 records
+  📄 SINGRAULI.xlsx → 2787 records
+  📄 TIKAMGARH.xlsx → 2329 records
+  📄 UJJAIN.xlsx → 3820 records
+  📄 UMARIA.xlsx → 1547 records
+  📄 VIDISHA.xlsx → 3588 records
+📂 Folder "MADHYA PRADESH" Total → 167269 records
+
+📁 Folder: MAHARASHTRA
+  📄 AHMADNAGAR.xlsx → 5559 records
+  📄 AKOLA.xlsx → 1934 records
+  📄 AMRAVATI.xlsx → 2999 records
+  📄 BHANDARA.xlsx → 1378 records
+  📄 BID.xlsx → 3958 records
+  📄 BULDANA.xlsx → 2605 records
+  📄 CHANDRAPUR.xlsx → 2710 records
+  📄 CHHATRAPATI SAMBHAJINAGAR.xlsx → 5055 records
+  📄 DHARASHIV.xlsx → 1923 records
+  📄 DHULE.xlsx → 2079 records
+  📄 GADCHIROLI.xlsx → 2126 records
+  📄 GONDIYA.xlsx → 1743 records
+  📄 HINGOLI.xlsx → 1425 records
+  📄 JALGAON.xlsx → 3544 records
+  📄 JALNA.xlsx → 2623 records
+  📄 KOLHAPUR.xlsx → 3876 records
+  📄 LATUR.xlsx → 2849 records
+  📄 MUMBAI (SUBURBAN).xlsx → 2787 records
+  📄 MUMBAI II.xlsx → 1936 records
+  📄 NAGPUR.xlsx → 4378 records
+  📄 NANDED.xlsx → 4038 records
+  📄 NANDURBAR.xlsx → 2166 records
+  📄 NASHIK.xlsx → 5918 records
+  📄 PALGHAR.xlsx → 3636 records
+  📄 PARBHANI.xlsx → 2267 records
+  📄 PUNE.xlsx → 8026 records
+  📄 RAIGARH (MAHARASHTRA).xlsx → 3948 records
+  📄 RATNAGIRI.xlsx → 3442 records
+  📄 SANGLI.xlsx → 3137 records
+  📄 SATARA.xlsx → 3947 records
+  📄 SINDHUDURG.xlsx → 1796 records
+  📄 SOLAPUR.xlsx → 4966 records
+  📄 THANE.xlsx → 5259 records
+  📄 WARDHA.xlsx → 1549 records
+  📄 WASHIM.xlsx → 1461 records
+  📄 YAVATMAL.xlsx → 3462 records
+📂 Folder "MAHARASHTRA" Total → 116505 records
+
+📁 Folder: MANIPUR
+  📄 BISHNUPUR.xlsx → 396 records
+  📄 CHANDEL.xlsx → 241 records
+  📄 CHURACHANDPUR.xlsx → 507 records
+  📄 IMPHAL EAST.xlsx → 632 records
+  📄 IMPHAL WEST.xlsx → 691 records
+  📄 JIRIBAM.xlsx → 126 records
+  📄 KAKCHING.xlsx → 212 records
+  📄 KAMJONG.xlsx → 172 records
+  📄 KANGPOKPI.xlsx → 546 records
+  📄 NONEY.xlsx → 165 records
+  📄 PHERZAWL.xlsx → 141 records
+  📄 SENAPATI.xlsx → 381 records
+  📄 TAMENGLONG.xlsx → 290 records
+  📄 TENGNOUPAL.xlsx → 167 records
+  📄 THOUBAL.xlsx → 463 records
+  📄 UKHRUL.xlsx → 274 records
+📂 Folder "MANIPUR" Total → 5404 records
+
+📁 Folder: MEGHALAYA
+  📄 EAST GARO HILLS.xlsx → 759 records
+  📄 EAST JAINTIA HILLS.xlsx → 723 records
+  📄 EAST KHASI HILLS.xlsx → 3026 records
+  📄 EASTERN WEST KHASI HILLS.xlsx → 683 records
+  📄 NORTH GARO HILLS.xlsx → 917 records
+  📄 RI BHOI.xlsx → 1361 records
+  📄 SOUTH GARO HILLS.xlsx → 1089 records
+  📄 SOUTH WEST GARO HILLS.xlsx → 825 records
+  📄 SOUTH WEST KHASI HILLS.xlsx → 1062 records
+  📄 WEST GARO HILLS.xlsx → 2554 records
+  📄 WEST JAINTIA HILLS.xlsx → 1301 records
+  📄 WEST KHASI HILLS.xlsx → 1251 records
+📂 Folder "MEGHALAYA" Total → 15551 records
+
+📁 Folder: MIZORAM
+  📄 AIZAWL.xlsx → 1023 records
+  📄 CHAMPHAI.xlsx → 285 records
+  📄 HNAHTHIAL.xlsx → 154 records
+  📄 KHAWZAWL.xlsx → 148 records
+  📄 KOLASIB.xlsx → 312 records
+  📄 LAWNGTLAI.xlsx → 618 records
+  📄 LUNGLEI.xlsx → 628 records
+  📄 MAMIT.xlsx → 401 records
+  📄 SAIHA.xlsx → 282 records
+  📄 SAITUAL.xlsx → 218 records
+  📄 SERCHHIP.xlsx → 253 records
+📂 Folder "MIZORAM" Total → 4322 records
+
+📁 Folder: NAGALAND
+  📄 DIMAPUR.xlsx → 578 records
+  📄 KIPHIRE.xlsx → 156 records
+  📄 KOHIMA.xlsx → 310 records
+  📄 LONGLENG.xlsx → 115 records
+  📄 MOKOKCHUNG.xlsx → 289 records
+  📄 MON.xlsx → 329 records
+  📄 PEREN.xlsx → 181 records
+  📄 PHEK.xlsx → 259 records
+  📄 TUENSANG.xlsx → 270 records
+  📄 WOKHA.xlsx → 227 records
+  📄 ZUNHEBOTO.xlsx → 299 records
+📂 Folder "NAGALAND" Total → 3013 records
+
+📁 Folder: NAVODAYA VIDYALAYA SAMITI
+  📄 BHOPAL REGION.xlsx → 113 records
+  📄 CHANDIGARH REGION.xlsx → 58 records
+  📄 HYDERABAD REGION.xlsx → 83 records
+  📄 JAIPUR REGION.xlsx → 61 records
+  📄 LUCKNOW REGION.xlsx → 89 records
+  📄 PATNA REGION.xlsx → 83 records
+  📄 PUNE REGION.xlsx → 73 records
+  📄 SHILLONG REGION .xlsx → 106 records
+📂 Folder "NAVODAYA VIDYALAYA SAMITI" Total → 666 records
+
+📁 Folder: ODISHA
+  📄 ANGUL.xlsx → 2070 records
+  📄 BALASORE.xlsx → 3733 records
+  📄 BARAGARH.xlsx → 2206 records
+  📄 BHADRAK.xlsx → 2435 records
+  📄 BOLANGIR.xlsx → 2801 records
+  📄 BOUDH.xlsx → 946 records
+  📄 CUTTACK.xlsx → 3460 records
+  📄 DEOGARH.xlsx → 725 records
+  📄 DHENKANAL.xlsx → 1948 records
+  📄 GAJAPATI.xlsx → 1457 records
+  📄 GANJAM.xlsx → 4595 records
+  📄 JAGATSINGHPUR.xlsx → 1906 records
+  📄 JAJPUR.xlsx → 3018 records
+  📄 JHARSUGUDA.xlsx → 882 records
+  📄 KALAHANDI.xlsx → 2919 records
+  📄 KANDHAMAL.xlsx → 2124 records
+  📄 KENDRAPARA.xlsx → 2520 records
+  📄 KEONJHAR.xlsx → 3489 records
+  📄 KHURDHA.xlsx → 2599 records
+  📄 KORAPUT.xlsx → 2948 records
+  📄 MALKANGIRI.xlsx → 1465 records
+  📄 MAYURBHANJ.xlsx → 5194 records
+  📄 NABARANGPUR.xlsx → 2123 records
+  📄 NAYAGARH.xlsx → 1564 records
+  📄 NUAPADA.xlsx → 1252 records
+  📄 PURI.xlsx → 2752 records
+  📄 RAYAGADA.xlsx → 2273 records
+  📄 SAMBALPUR.xlsx → 1795 records
+  📄 SONEPUR.xlsx → 1210 records
+  📄 SUNDERGARH.xlsx → 3309 records
+📂 Folder "ODISHA" Total → 71718 records
+
+📁 Folder: PUDUCHERRY
+  📄 KARAIKAL.xlsx → 189 records
+  📄 MAHE.xlsx → 34 records
+  📄 PONDICHERRY.xlsx → 582 records
+  📄 YANAM.xlsx → 37 records
+📂 Folder "PUDUCHERRY" Total → 842 records
+
+📁 Folder: PUNJAB
+  📄 AMRITSAR.xlsx → 2643 records
+  📄 BARNALA.xlsx → 549 records
+  📄 BATHINDA.xlsx → 1287 records
+  📄 FARIDKOT.xlsx → 633 records
+  📄 FATEHGARH SAHIB.xlsx → 888 records
+  📄 FAZILKA.xlsx → 1179 records
+  📄 FIROZPUR.xlsx → 1282 records
+  📄 GURDASPUR.xlsx → 2414 records
+  📄 HOSHIARPUR.xlsx → 2375 records
+  📄 JALANDHAR.xlsx → 2605 records
+  📄 KAPURTHALA.xlsx → 1211 records
+  📄 LUDHIANA.xlsx → 3370 records
+  📄 MALERKOTLA.xlsx → 444 records
+  📄 MANSA.xlsx → 976 records
+  📄 MOGA.xlsx → 979 records
+  📄 MOHALI.xlsx → 1131 records
+  📄 MUKTSAR.xlsx → 912 records
+  📄 NAWANSHAHR.xlsx → 865 records
+  📄 PATHANKOT.xlsx → 932 records
+  📄 PATIALA.xlsx → 2180 records
+  📄 RUPNAGAR.xlsx → 1173 records
+  📄 SANGRUR.xlsx → 1238 records
+  📄 TARAN TARAN.xlsx → 1346 records
+📂 Folder "PUNJAB" Total → 32612 records
+
+📁 Folder: RAJASTHAN
+  📄 AJMER.xlsx → 2678 records
+  📄 ALWAR.xlsx → 3156 records
+  📄 BALOTARA.xlsx → 2294 records
+  📄 BANSWARA.xlsx → 4317 records
+  📄 BARAN.xlsx → 2338 records
+  📄 BARMER.xlsx → 4006 records
+  📄 BEAWAR.xlsx → 1851 records
+  📄 BHARATPUR.xlsx → 2069 records
+  📄 BHILWARA.xlsx → 4289 records
+  📄 BIKANER.xlsx → 3979 records
+  📄 BUNDI.xlsx → 2021 records
+  📄 CHITTAURGARH.xlsx → 2752 records
+  📄 CHURU.xlsx → 2930 records
+  📄 DAUSA.xlsx → 2848 records
+  📄 DEEG.xlsx → 1549 records
+  📄 DHAULPUR.xlsx → 1967 records
+  📄 DIDWANA-KUCHAMAN.xlsx → 2577 records
+  📄 DUNGARPUR.xlsx → 3408 records
+  📄 GANGANAGAR.xlsx → 3291 records
+  📄 HANUMANGARH.xlsx → 2297 records
+  📄 JAIPUR.xlsx → 9494 records
+  📄 JAISALMER.xlsx → 1928 records
+  📄 JALOR.xlsx → 2982 records
+  📄 JHALAWAR.xlsx → 2356 records
+  📄 JHUNJHUNU.xlsx → 3129 records
+  📄 JODHPUR.xlsx → 4944 records
+  📄 KARAULI.xlsx → 2478 records
+  📄 KHAIRTHAL-TIJARA.xlsx → 1570 records
+  📄 KOTA.xlsx → 2551 records
+  📄 KOTPUTLI-BEHROR.xlsx → 2036 records
+  📄 NAGAUR.xlsx → 2819 records
+  📄 PALI.xlsx → 2440 records
+  📄 PHALODI.xlsx → 1764 records
+  📄 PRATAPGARH (RAJ.).xlsx → 2177 records
+  📄 RAJSAMAND.xlsx → 2382 records
+  📄 SALUMBAR.xlsx → 1391 records
+  📄 SAWAI MADHOPUR.xlsx → 2192 records
+  📄 SIKAR.xlsx → 4068 records
+  📄 SIROHI.xlsx → 1498 records
+  📄 TONK.xlsx → 2682 records
+  📄 UDAIPUR.xlsx → 4460 records
+📂 Folder "RAJASTHAN" Total → 117958 records
+
+📁 Folder: SIKKIM
+  📄 GANGTOK.xlsx → 282 records
+  📄 GYALSHING.xlsx → 211 records
+  📄 MANGAN.xlsx → 124 records
+  📄 NAMCHI.xlsx → 417 records
+  📄 PAKYONG.xlsx → 219 records
+  📄 SORENG.xlsx → 172 records
+📂 Folder "SIKKIM" Total → 1425 records
+
+📁 Folder: TAMILNADU
+  📄 ARIYALUR.xlsx → 802 records
+  📄 CHENGALPATTU.xlsx → 1574 records
+  📄 CHENNAI (EXT. GCC).xlsx → 2344 records
+  📄 COIMBATORE.xlsx → 2139 records
+  📄 CUDDALORE.xlsx → 2267 records
+  📄 DHARMAPURI.xlsx → 1649 records
+  📄 DINDIGUL.xlsx → 2023 records
+  📄 ERODE.xlsx → 1814 records
+  📄 KALLAKURICHI.xlsx → 1182 records
+  📄 KANCHEEPURAM.xlsx → 938 records
+  📄 KANNIYAKUMARI.xlsx → 1255 records
+  📄 KARUR.xlsx → 1088 records
+  📄 KRISHNAGIRI.xlsx → 2090 records
+  📄 MADURAI.xlsx → 2315 records
+  📄 MAYILADUTHURAI.xlsx → 848 records
+  📄 NAGAPATTINAM.xlsx → 704 records
+  📄 NAMAKKAL.xlsx → 1405 records
+  📄 PERAMBALUR.xlsx → 538 records
+  📄 PUDUKKOTTAI.xlsx → 1980 records
+  📄 RAMANATHAPURAM.xlsx → 1541 records
+  📄 RANIPET.xlsx → 1094 records
+  📄 SALEM.xlsx → 2522 records
+  📄 SIVAGANGAI.xlsx → 1637 records
+  📄 TENKASI.xlsx → 1334 records
+  📄 THANJAVUR.xlsx → 2092 records
+  📄 THE NILGIRIS.xlsx → 727 records
+  📄 THENI.xlsx → 969 records
+  📄 THOOTHUKKUDI.xlsx → 1895 records
+  📄 TIRUCHIRAPPALLI.xlsx → 2144 records
+  📄 TIRUNELVELI.xlsx → 1557 records
+  📄 TIRUPATHUR.xlsx → 1012 records
+  📄 TIRUPPUR.xlsx → 1988 records
+  📄 TIRUVALLUR.xlsx → 2069 records
+  📄 TIRUVANNAMALAI.xlsx → 2591 records
+  📄 TIRUVARUR.xlsx → 1291 records
+  📄 VELLORE.xlsx → 1309 records
+  📄 VILLUPURAM.xlsx → 1851 records
+  📄 VIRUDHUNAGAR.xlsx → 1774 records
+📂 Folder "TAMILNADU" Total → 60352 records
+
+📁 Folder: TELANGANA
+  📄 ADILABAD.xlsx → 1792 records
+  📄 BHADRADRI KOTHAGUDEM.xlsx → 2187 records
+  📄 HANUMAKONDA.xlsx → 1534 records
+  📄 HYDERABAD.xlsx → 5070 records
+  📄 JAGTIAL.xlsx → 1665 records
+  📄 JANGAON.xlsx → 901 records
+  📄 JAYASHANKAR BHUPALAPALLY.xlsx → 793 records
+  📄 JOGULAMBA GADWAL.xlsx → 790 records
+  📄 KAMAREDDY.xlsx → 1629 records
+  📄 KARIMNAGAR.xlsx → 1766 records
+  📄 KHAMMAM.xlsx → 2290 records
+  📄 KUMURAM BHEEM ASIFABAD.xlsx → 1484 records
+  📄 MAHABUBABAD.xlsx → 1686 records
+  📄 MAHABUBNAGAR.xlsx → 1633 records
+  📄 MANCHERIAL.xlsx → 1653 records
+  📄 MEDAK.xlsx → 1349 records
+  📄 MEDCHAL MALKAJGIRI.xlsx → 3715 records
+  📄 MULUGU.xlsx → 759 records
+  📄 NAGARKURNOOL.xlsx → 1481 records
+  📄 NALGONDA.xlsx → 2970 records
+  📄 NARAYANAPET.xlsx → 872 records
+  📄 NIRMAL.xlsx → 1404 records
+  📄 NIZAMABAD.xlsx → 2599 records
+  📄 PEDDAPALLI.xlsx → 1275 records
+  📄 RAJANNA SIRICILLA.xlsx → 928 records
+  📄 RANGAREDDY.xlsx → 4859 records
+  📄 SANGAREDDY.xlsx → 2474 records
+  📄 SIDDIPET.xlsx → 1767 records
+  📄 SURYAPET.xlsx → 1869 records
+  📄 VIKARABAD.xlsx → 1685 records
+  📄 WANAPARTHY.xlsx → 965 records
+  📄 WARANGAL.xlsx → 1627 records
+  📄 YADADRI BHUVANAGIRI.xlsx → 1353 records
+📂 Folder "TELANGANA" Total → 60824 records
+
+📁 Folder: TRIPURA
+  📄 DHALAI.xlsx → 926 records
+  📄 GOMATI.xlsx → 661 records
+  📄 KHOWAI.xlsx → 538 records
+  📄 NORTH TRIPURA.xlsx → 558 records
+  📄 SEPAHIJALA.xlsx → 696 records
+  📄 SOUTH TRIPURA.xlsx → 704 records
+  📄 UNAKOTI.xlsx → 399 records
+  📄 WEST TRIPURA.xlsx → 750 records
+📂 Folder "TRIPURA" Total → 5232 records
+
+📁 Folder: UTTAR PRADESH
+  📄 AGRA.xlsx → 6872 records
+  📄 ALIGARH.xlsx → 5625 records
+  📄 AMBEDKAR NAGAR.xlsx → 4608 records
+  📄 AMETHI - CSM NAGAR.xlsx → 3020 records
+  📄 AURAIYA.xlsx → 2914 records
+  📄 AZAMGARH.xlsx → 7517 records
+  📄 BAGHPAT.xlsx → 1540 records
+  📄 BAHRAICH.xlsx → 5057 records
+  📄 BALLIA.xlsx → 5230 records
+  📄 BALRAMPUR.xlsx → 3773 records
+  📄 BANDA.xlsx → 2822 records
+  📄 BARABANKI.xlsx → 4987 records
+  📄 BAREILLY.xlsx → 6257 records
+  📄 BASTI.xlsx → 4374 records
+  📄 BHADOI.xlsx → 2301 records
+  📄 BIJNOR.xlsx → 6371 records
+  📄 BUDAUN.xlsx → 4311 records
+  📄 BULANDSHAHR.xlsx → 5181 records
+  📄 CHANDAULI.xlsx → 2584 records
+  📄 CHITRAKOOT.xlsx → 1948 records
+  📄 DEORIA.xlsx → 5416 records
+  📄 ETAH.xlsx → 3858 records
+  📄 ETAWAH.xlsx → 3428 records
+  📄 FAIZABAD.xlsx → 4435 records
+  📄 FARRUKHABAD.xlsx → 3563 records
+  📄 FATEHPUR.xlsx → 4778 records
+  📄 FIROZABAD.xlsx → 4406 records
+  📄 GAUTAM BUDDHA NAGAR.xlsx → 2357 records
+  📄 GHAZIABAD.xlsx → 3363 records
+  📄 GHAZIPUR.xlsx → 7248 records
+  📄 GONDA.xlsx → 5892 records
+  📄 GORAKHPUR.xlsx → 6519 records
+  📄 HAMIRPUR (U.P.).xlsx → 2163 records
+  📄 HAPUR (PANCHSHEEL NAGAR).xlsx → 1673 records
+  📄 HARDOI.xlsx → 6474 records
+  📄 HATHRAS.xlsx → 2919 records
+  📄 JALAUN.xlsx → 3144 records
+  📄 JAUNPUR.xlsx → 7290 records
+  📄 JHANSI.xlsx → 3537 records
+  📄 JYOTIBA PHULE NAGAR (AMROHA).xlsx → 4142 records
+  📄 KANNAUJ.xlsx → 3413 records
+  📄 KANPUR DEHAT.xlsx → 3400 records
+  📄 KANPUR NAGAR.xlsx → 6456 records
+  📄 KANSHIRAM NAGAR.xlsx → 2785 records
+  📄 KAUSHAMBI.xlsx → 2745 records
+  📄 KHERI.xlsx → 5723 records
+  📄 KUSHINAGAR.xlsx → 5893 records
+  📄 LALITPUR.xlsx → 2243 records
+  📄 LUCKNOW.xlsx → 6491 records
+  📄 MAHARAJGANJ.xlsx → 4250 records
+  📄 MAHOBA.xlsx → 1613 records
+  📄 MAINPURI.xlsx → 4342 records
+  📄 MATHURA.xlsx → 4453 records
+  📄 MAU.xlsx → 3685 records
+  📄 MEERUT.xlsx → 4102 records
+  📄 MIRZAPUR.xlsx → 4145 records
+  📄 MORADABAD.xlsx → 5290 records
+  📄 MUZAFFARNAGAR.xlsx → 3663 records
+  📄 PILIBHIT.xlsx → 3218 records
+  📄 PRATAPGARH.xlsx → 5908 records
+  📄 PRAYAGRAJ.xlsx → 7839 records
+  📄 RAE BARELI.xlsx → 4299 records
+  📄 RAMPUR.xlsx → 4000 records
+  📄 SAHARANPUR.xlsx → 5616 records
+  📄 SAMBHAL (BHIM NAGAR).xlsx → 2951 records
+  📄 SANT KABIR NAGAR.xlsx → 2961 records
+  📄 SHAHJAHANPUR.xlsx → 5119 records
+  📄 SHAMLI (PRABUDH NAGAR).xlsx → 1760 records
+  📄 SHRAWASTI.xlsx → 1867 records
+  📄 SIDDHARTHNAGAR.xlsx → 4215 records
+  📄 SITAPUR.xlsx → 7364 records
+  📄 SONBHADRA.xlsx → 3319 records
+  📄 SULTANPUR.xlsx → 4165 records
+  📄 UNNAO.xlsx → 5612 records
+  📄 VARANASI.xlsx → 4101 records
+📂 Folder "UTTAR PRADESH" Total → 322903 records
+
+📁 Folder: UTTARAKHAND
+  📄 ALMORA.xlsx → 2284 records
+  📄 BAGESHWAR.xlsx → 994 records
+  📄 CHAMOLI.xlsx → 1795 records
+  📄 CHAMPAWAT.xlsx → 872 records
+  📄 DEHRADUN.xlsx → 2933 records
+  📄 HARDWAR.xlsx → 2843 records
+  📄 NAINITAL.xlsx → 2153 records
+  📄 PAURI.xlsx → 2734 records
+  📄 PITHORAGARH.xlsx → 2011 records
+  📄 RUDRAPRAYAG.xlsx → 1038 records
+  📄 TEHRI GARHWAL.xlsx → 2594 records
+  📄 UDHAM SINGH NAGAR.xlsx → 2597 records
+  📄 UTTARKASHI.xlsx → 1445 records
+📂 Folder "UTTARAKHAND" Total → 26293 records
+
+📁 Folder: WEST BENGAL
+  📄 ALIPURDUAR.xlsx → 2071 records
+  📄 BANKURA.xlsx → 5326 records
+  📄 BIRBHUM.xlsx → 4355 records
+  📄 COOCHBEHAR.xlsx → 3939 records
+  📄 DAKSHIN DINAJPUR.xlsx → 2560 records
+  📄 DARJILING.xlsx → 1339 records
+  📄 HOOGHLY.xlsx → 4861 records
+  📄 HOWRAH.xlsx → 3790 records
+  📄 JALPAIGURI.xlsx → 2934 records
+  📄 JHARGRAM.xlsx → 2536 records
+  📄 KALIMPONG.xlsx → 574 records
+  📄 KOLKATA.xlsx → 2883 records
+  📄 MALDAH.xlsx → 5094 records
+  📄 MURSHIDABAD.xlsx → 7382 records
+  📄 NADIA.xlsx → 4684 records
+  📄 NORTH TWENTY FOUR PARGANAS.xlsx → 7652 records
+  📄 PASCHIM BARDHAMAN.xlsx → 2102 records
+  📄 PASCHIM MEDINIPUR.xlsx → 7343 records
+  📄 PURBA BARDHAMAN.xlsx → 5143 records
+  📄 PURBA MEDINIPUR.xlsx → 6867 records
+  📄 PURULIYA.xlsx → 5145 records
+  📄 SILIGURI.xlsx → 1168 records
+  📄 SOUTH TWENTY FOUR PARGANAS.xlsx → 7609 records
+  📄 UTTAR DINAJPUR.xlsx → 3470 records
+📂 Folder "WEST BENGAL" Total → 100827 records
+
+✅ GRAND TOTAL RECORDS: 1726514

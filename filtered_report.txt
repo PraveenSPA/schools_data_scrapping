@@ -1,0 +1,5940 @@
+===============================================
+         FILTERED EXCEL REPORT
+===============================================
+
+--------------------------------------------------
+STATE: ANDAMAN & NICOBAR ISLANDS
+--------------------------------------------------
+
+DISTRICT: ANDAMANS
+   9to10        : 21
+   11to12       : 0
+   Duplicates   : 0
+   Others       : 123
+   District Total : 144
+
+DISTRICT: MIDDLE AND NORTH ANDAMANS
+   9to10        : 24
+   11to12       : 0
+   Duplicates   : 0
+   Others       : 146
+   District Total : 170
+
+DISTRICT: NICOBARS
+   9to10        : 8
+   11to12       : 0
+   Duplicates   : 0
+   Others       : 40
+   District Total : 48
+
+STATE TOTAL (ANDAMAN & NICOBAR ISLANDS) : 362
+
+--------------------------------------------------
+STATE: ANDHRA PRADESH
+--------------------------------------------------
+
+DISTRICT: ANAKAPALLI
+   9to10        : 385
+   11to12       : 93
+   Duplicates   : 43
+   Others       : 1817
+   District Total : 2338
+
+DISTRICT: ANANTAPUR
+   9to10        : 543
+   11to12       : 96
+   Duplicates   : 59
+   Others       : 2207
+   District Total : 2905
+
+DISTRICT: ANNAMAYYA
+   9to10        : 457
+   11to12       : 78
+   Duplicates   : 62
+   Others       : 2761
+   District Total : 3358
+
+DISTRICT: ASR
+   9to10        : 252
+   11to12       : 49
+   Duplicates   : 40
+   Others       : 2810
+   District Total : 3151
+
+DISTRICT: BAPATLA
+   9to10        : 312
+   11to12       : 75
+   Duplicates   : 42
+   Others       : 1774
+   District Total : 2203
+
+DISTRICT: CHITTOOR
+   9to10        : 484
+   11to12       : 95
+   Duplicates   : 52
+   Others       : 2778
+   District Total : 3409
+
+DISTRICT: EAST GODAVARI
+   9to10        : 389
+   11to12       : 96
+   Duplicates   : 33
+   Others       : 1465
+   District Total : 1983
+
+DISTRICT: ELURU
+   9to10        : 425
+   11to12       : 102
+   Duplicates   : 39
+   Others       : 2269
+   District Total : 2835
+
+DISTRICT: GUNTUR
+   9to10        : 469
+   11to12       : 148
+   Duplicates   : 38
+   Others       : 1613
+   District Total : 2268
+
+DISTRICT: KADAPA
+   9to10        : 567
+   11to12       : 113
+   Duplicates   : 67
+   Others       : 2878
+   District Total : 3625
+
+DISTRICT: KAKINADA
+   9to10        : 444
+   11to12       : 106
+   Duplicates   : 44
+   Others       : 1781
+   District Total : 2375
+
+DISTRICT: KONASEEMA
+   9to10        : 369
+   11to12       : 100
+   Duplicates   : 37
+   Others       : 1974
+   District Total : 2480
+
+DISTRICT: KRISHNA
+   9to10        : 370
+   11to12       : 102
+   Duplicates   : 54
+   Others       : 1909
+   District Total : 2435
+
+DISTRICT: KURNOOL
+   9to10        : 522
+   11to12       : 111
+   Duplicates   : 55
+   Others       : 2037
+   District Total : 2725
+
+DISTRICT: MANYAM
+   9to10        : 201
+   11to12       : 54
+   Duplicates   : 31
+   Others       : 1706
+   District Total : 1992
+
+DISTRICT: NANDYAL
+   9to10        : 429
+   11to12       : 76
+   Duplicates   : 61
+   Others       : 1801
+   District Total : 2367
+
+DISTRICT: NELLORE
+   9to10        : 607
+   11to12       : 141
+   Duplicates   : 70
+   Others       : 3388
+   District Total : 4206
+
+DISTRICT: NTR
+   9to10        : 483
+   11to12       : 145
+   Duplicates   : 38
+   Others       : 1566
+   District Total : 2232
+
+DISTRICT: PALNADU
+   9to10        : 432
+   11to12       : 89
+   Duplicates   : 53
+   Others       : 1927
+   District Total : 2501
+
+DISTRICT: PRAKASAM
+   9to10        : 556
+   11to12       : 130
+   Duplicates   : 67
+   Others       : 2983
+   District Total : 3736
+
+DISTRICT: SRI SATYASAI
+   9to10        : 400
+   11to12       : 64
+   Duplicates   : 58
+   Others       : 2457
+   District Total : 2979
+
+DISTRICT: SRIKAKULAM
+   9to10        : 547
+   11to12       : 109
+   Duplicates   : 57
+   Others       : 2952
+   District Total : 3665
+
+DISTRICT: TIRUPATI
+   9to10        : 545
+   11to12       : 139
+   Duplicates   : 73
+   Others       : 2862
+   District Total : 3619
+
+DISTRICT: VISAKHAPATNAM
+   9to10        : 506
+   11to12       : 175
+   Duplicates   : 33
+   Others       : 1208
+   District Total : 1922
+
+DISTRICT: VIZIANAGARAM
+   9to10        : 402
+   11to12       : 115
+   Duplicates   : 58
+   Others       : 2213
+   District Total : 2788
+
+DISTRICT: WEST GODAVARI
+   9to10        : 417
+   11to12       : 101
+   Duplicates   : 31
+   Others       : 1817
+   District Total : 2366
+
+STATE TOTAL (ANDHRA PRADESH) : 72463
+
+--------------------------------------------------
+STATE: ARUNACHAL PRADESH
+--------------------------------------------------
+
+DISTRICT: ANJAW
+   9to10        : 3
+   11to12       : 0
+   Duplicates   : 2
+   Others       : 90
+   District Total : 95
+
+DISTRICT: CAPITAL COMPLEX ITANAGAR
+   9to10        : 24
+   11to12       : 0
+   Duplicates   : 26
+   Others       : 176
+   District Total : 226
+
+DISTRICT: CHANGLANG
+   9to10        : 29
+   11to12       : 0
+   Duplicates   : 14
+   Others       : 320
+   District Total : 363
+
+DISTRICT: DIBANG VALLEY
+   9to10        : 1
+   11to12       : 0
+   Duplicates   : 1
+   Others       : 29
+   District Total : 31
+
+DISTRICT: EAST KAMENG
+   9to10        : 11
+   11to12       : 0
+   Duplicates   : 7
+   Others       : 234
+   District Total : 252
+
+DISTRICT: EAST SIANG
+   9to10        : 25
+   11to12       : 0
+   Duplicates   : 12
+   Others       : 133
+   District Total : 170
+
+DISTRICT: KAMLE
+   9to10        : 3
+   11to12       : 0
+   Duplicates   : 4
+   Others       : 120
+   District Total : 127
+
+DISTRICT: KRA DADI
+   9to10        : 10
+   11to12       : 0
+   Duplicates   : 3
+   Others       : 148
+   District Total : 161
+
+DISTRICT: KURUNG KUMEY
+   9to10        : 10
+   11to12       : 0
+   Duplicates   : 4
+   Others       : 175
+   District Total : 189
+
+DISTRICT: LEPA RADA
+   9to10        : 4
+   11to12       : 0
+   Duplicates   : 4
+   Others       : 64
+   District Total : 72
+
+DISTRICT: LOHIT
+   9to10        : 12
+   11to12       : 0
+   Duplicates   : 4
+   Others       : 91
+   District Total : 107
+
+DISTRICT: LONGDING
+   9to10        : 10
+   11to12       : 0
+   Duplicates   : 5
+   Others       : 94
+   District Total : 109
+
+DISTRICT: LOWER DIBANG VALLEY
+   9to10        : 15
+   11to12       : 0
+   Duplicates   : 6
+   Others       : 109
+   District Total : 130
+
+DISTRICT: LOWER SIANG
+   9to10        : 7
+   11to12       : 0
+   Duplicates   : 5
+   Others       : 80
+   District Total : 92
+
+DISTRICT: LOWER SUBANSIRI
+   9to10        : 14
+   11to12       : 0
+   Duplicates   : 4
+   Others       : 89
+   District Total : 107
+
+DISTRICT: NAMSAI
+   9to10        : 18
+   11to12       : 0
+   Duplicates   : 8
+   Others       : 202
+   District Total : 228
+
+DISTRICT: PAKKE KESSANG
+   9to10        : 4
+   11to12       : 0
+   Duplicates   : 2
+   Others       : 51
+   District Total : 57
+
+DISTRICT: PAPUM PARE
+   9to10        : 20
+   11to12       : 0
+   Duplicates   : 10
+   Others       : 280
+   District Total : 310
+
+DISTRICT: SHI YOMI
+   9to10        : 4
+   11to12       : 0
+   Duplicates   : 1
+   Others       : 39
+   District Total : 44
+
+DISTRICT: SIANG
+   9to10        : 9
+   11to12       : 0
+   Duplicates   : 7
+   Others       : 125
+   District Total : 141
+
+DISTRICT: TAWANG
+   9to10        : 13
+   11to12       : 0
+   Duplicates   : 5
+   Others       : 125
+   District Total : 143
+
+DISTRICT: TIRAP
+   9to10        : 15
+   11to12       : 0
+   Duplicates   : 4
+   Others       : 143
+   District Total : 162
+
+DISTRICT: UPPER SIANG
+   9to10        : 7
+   11to12       : 0
+   Duplicates   : 5
+   Others       : 122
+   District Total : 134
+
+DISTRICT: UPPER SUBANSIRI
+   9to10        : 19
+   11to12       : 0
+   Duplicates   : 5
+   Others       : 255
+   District Total : 279
+
+DISTRICT: WEST KAMENG
+   9to10        : 18
+   11to12       : 0
+   Duplicates   : 7
+   Others       : 212
+   District Total : 237
+
+DISTRICT: WEST SIANG
+   9to10        : 14
+   11to12       : 0
+   Duplicates   : 7
+   Others       : 128
+   District Total : 149
+
+STATE TOTAL (ARUNACHAL PRADESH) : 4115
+
+--------------------------------------------------
+STATE: ASSAM
+--------------------------------------------------
+
+DISTRICT: BAJALI
+   9to10        : 99
+   11to12       : 8
+   Duplicates   : 30
+   Others       : 583
+   District Total : 720
+
+DISTRICT: BAKSA
+   9to10        : 178
+   11to12       : 17
+   Duplicates   : 32
+   Others       : 1408
+   District Total : 1635
+
+DISTRICT: BARPETA
+   9to10        : 370
+   11to12       : 46
+   Duplicates   : 151
+   Others       : 2729
+   District Total : 3296
+
+DISTRICT: BISWANATH
+   9to10        : 134
+   11to12       : 12
+   Duplicates   : 53
+   Others       : 1433
+   District Total : 1632
+
+DISTRICT: BONGAIGAON
+   9to10        : 157
+   11to12       : 14
+   Duplicates   : 68
+   Others       : 1471
+   District Total : 1710
+
+DISTRICT: CACHAR
+   9to10        : 272
+   11to12       : 30
+   Duplicates   : 91
+   Others       : 3044
+   District Total : 3437
+
+DISTRICT: CHARAIDEO
+   9to10        : 85
+   11to12       : 11
+   Duplicates   : 33
+   Others       : 868
+   District Total : 997
+
+DISTRICT: CHIRANG
+   9to10        : 119
+   11to12       : 8
+   Duplicates   : 33
+   Others       : 1282
+   District Total : 1442
+
+DISTRICT: DARRANG
+   9to10        : 205
+   11to12       : 29
+   Duplicates   : 87
+   Others       : 1593
+   District Total : 1914
+
+DISTRICT: DHEMAJI
+   9to10        : 239
+   11to12       : 42
+   Duplicates   : 63
+   Others       : 2164
+   District Total : 2508
+
+DISTRICT: DHUBRI
+   9to10        : 288
+   11to12       : 22
+   Duplicates   : 104
+   Others       : 3506
+   District Total : 3920
+
+DISTRICT: DIBRUGARH
+   9to10        : 303
+   11to12       : 20
+   Duplicates   : 82
+   Others       : 2031
+   District Total : 2436
+
+DISTRICT: DIMA HASAO
+   9to10        : 78
+   11to12       : 5
+   Duplicates   : 22
+   Others       : 1018
+   District Total : 1123
+
+DISTRICT: GOALPARA
+   9to10        : 220
+   11to12       : 22
+   Duplicates   : 70
+   Others       : 2435
+   District Total : 2747
+
+DISTRICT: GOLAGHAT
+   9to10        : 274
+   11to12       : 27
+   Duplicates   : 68
+   Others       : 2002
+   District Total : 2371
+
+DISTRICT: HAILAKANDI
+   9to10        : 114
+   11to12       : 10
+   Duplicates   : 71
+   Others       : 3247
+   District Total : 3442
+
+DISTRICT: HOJAI
+   9to10        : 143
+   11to12       : 12
+   Duplicates   : 72
+   Others       : 1194
+   District Total : 1421
+
+DISTRICT: JORHAT
+   9to10        : 215
+   11to12       : 27
+   Duplicates   : 87
+   Others       : 1799
+   District Total : 2128
+
+DISTRICT: KAMRUP-METRO
+   9to10        : 298
+   11to12       : 34
+   Duplicates   : 119
+   Others       : 866
+   District Total : 1317
+
+DISTRICT: KAMRUP-RURAL
+   9to10        : 392
+   11to12       : 24
+   Duplicates   : 96
+   Others       : 3021
+   District Total : 3533
+
+DISTRICT: KARBI ANGLONG
+   9to10        : 253
+   11to12       : 35
+   Duplicates   : 41
+   Others       : 1682
+   District Total : 2011
+
+DISTRICT: KARIMGANJ
+   9to10        : 150
+   11to12       : 15
+   Duplicates   : 85
+   Others       : 3121
+   District Total : 3371
+
+DISTRICT: KOKRAJHAR
+   9to10        : 172
+   11to12       : 26
+   Duplicates   : 39
+   Others       : 2799
+   District Total : 3036
+
+DISTRICT: LAKHIMPUR
+   9to10        : 340
+   11to12       : 55
+   Duplicates   : 95
+   Others       : 3169
+   District Total : 3659
+
+DISTRICT: MAJULI
+   9to10        : 87
+   11to12       : 10
+   Duplicates   : 19
+   Others       : 875
+   District Total : 991
+
+DISTRICT: MORIGAON
+   9to10        : 166
+   11to12       : 20
+   Duplicates   : 49
+   Others       : 1810
+   District Total : 2045
+
+DISTRICT: NAGAON
+   9to10        : 377
+   11to12       : 28
+   Duplicates   : 268
+   Others       : 3035
+   District Total : 3708
+
+DISTRICT: NALBARI
+   9to10        : 211
+   11to12       : 24
+   Duplicates   : 66
+   Others       : 1633
+   District Total : 1934
+
+DISTRICT: SIBSAGAR
+   9to10        : 196
+   11to12       : 23
+   Duplicates   : 62
+   Others       : 1606
+   District Total : 1887
+
+DISTRICT: SONITPUR
+   9to10        : 190
+   11to12       : 12
+   Duplicates   : 80
+   Others       : 1577
+   District Total : 1859
+
+DISTRICT: SOUTH SALMARA-MANKACHAR
+   9to10        : 99
+   11to12       : 5
+   Duplicates   : 27
+   Others       : 792
+   District Total : 923
+
+DISTRICT: TAMULPUR
+   9to10        : 94
+   11to12       : 8
+   Duplicates   : 22
+   Others       : 923
+   District Total : 1047
+
+DISTRICT: TINSUKIA
+   9to10        : 255
+   11to12       : 22
+   Duplicates   : 82
+   Others       : 1684
+   District Total : 2043
+
+DISTRICT: UDALGURI
+   9to10        : 184
+   11to12       : 18
+   Duplicates   : 32
+   Others       : 1737
+   District Total : 1971
+
+DISTRICT: WEST KARBI ANGLONG
+   9to10        : 103
+   11to12       : 10
+   Duplicates   : 19
+   Others       : 999
+   District Total : 1131
+
+STATE TOTAL (ASSAM) : 75345
+
+--------------------------------------------------
+STATE: BIHAR
+--------------------------------------------------
+
+DISTRICT: ARARIA
+   9to10        : 20
+   11to12       : 7
+   Duplicates   : 255
+   Others       : 2694
+   District Total : 2976
+
+DISTRICT: ARWAL
+   9to10        : 11
+   11to12       : 6
+   Duplicates   : 79
+   Others       : 797
+   District Total : 893
+
+DISTRICT: AURANGABAD (BIHAR)
+   9to10        : 31
+   11to12       : 11
+   Duplicates   : 259
+   Others       : 2726
+   District Total : 3027
+
+DISTRICT: BANKA
+   9to10        : 30
+   11to12       : 10
+   Duplicates   : 218
+   Others       : 2397
+   District Total : 2655
+
+DISTRICT: BEGUSARAI
+   9to10        : 32
+   11to12       : 11
+   Duplicates   : 299
+   Others       : 2098
+   District Total : 2440
+
+DISTRICT: BHAGALPUR
+   9to10        : 37
+   11to12       : 4
+   Duplicates   : 365
+   Others       : 2349
+   District Total : 2755
+
+DISTRICT: BHOJPUR
+   9to10        : 45
+   11to12       : 0
+   Duplicates   : 300
+   Others       : 2655
+   District Total : 3000
+
+DISTRICT: BUXAR
+   9to10        : 34
+   11to12       : 14
+   Duplicates   : 179
+   Others       : 1649
+   District Total : 1876
+
+DISTRICT: DARBHANGA
+   9to10        : 48
+   11to12       : 9
+   Duplicates   : 406
+   Others       : 3125
+   District Total : 3588
+
+DISTRICT: GAYA
+   9to10        : 61
+   11to12       : 15
+   Duplicates   : 458
+   Others       : 4249
+   District Total : 4783
+
+DISTRICT: GOPALGANJ
+   9to10        : 48
+   11to12       : 16
+   Duplicates   : 271
+   Others       : 2490
+   District Total : 2825
+
+DISTRICT: JAMUI
+   9to10        : 17
+   11to12       : 6
+   Duplicates   : 189
+   Others       : 1998
+   District Total : 2210
+
+DISTRICT: JEHANABAD
+   9to10        : 22
+   11to12       : 5
+   Duplicates   : 118
+   Others       : 1090
+   District Total : 1235
+
+DISTRICT: KAIMUR (BHABUA)
+   9to10        : 17
+   11to12       : 7
+   Duplicates   : 181
+   Others       : 1480
+   District Total : 1685
+
+DISTRICT: KATIHAR
+   9to10        : 21
+   11to12       : 6
+   Duplicates   : 298
+   Others       : 2542
+   District Total : 2867
+
+DISTRICT: KHAGARIA
+   9to10        : 27
+   11to12       : 11
+   Duplicates   : 144
+   Others       : 1281
+   District Total : 1463
+
+DISTRICT: KISHANGANJ
+   9to10        : 27
+   11to12       : 5
+   Duplicates   : 163
+   Others       : 1980
+   District Total : 2175
+
+DISTRICT: LAKHISARAI
+   9to10        : 9
+   11to12       : 4
+   Duplicates   : 110
+   Others       : 1020
+   District Total : 1143
+
+DISTRICT: MADHEPURA
+   9to10        : 14
+   11to12       : 8
+   Duplicates   : 202
+   Others       : 2063
+   District Total : 2287
+
+DISTRICT: MADHUBANI
+   9to10        : 55
+   11to12       : 21
+   Duplicates   : 461
+   Others       : 3741
+   District Total : 4278
+
+DISTRICT: MUNGER
+   9to10        : 29
+   11to12       : 15
+   Duplicates   : 143
+   Others       : 1361
+   District Total : 1548
+
+DISTRICT: MUZAFFARPUR
+   9to10        : 27
+   11to12       : 12
+   Duplicates   : 482
+   Others       : 4039
+   District Total : 4560
+
+DISTRICT: NALANDA
+   9to10        : 32
+   11to12       : 11
+   Duplicates   : 332
+   Others       : 3272
+   District Total : 3647
+
+DISTRICT: NAWADA
+   9to10        : 17
+   11to12       : 6
+   Duplicates   : 229
+   Others       : 2337
+   District Total : 2589
+
+DISTRICT: PASHCHIM CHAMPARAN
+   9to10        : 42
+   11to12       : 10
+   Duplicates   : 378
+   Others       : 3473
+   District Total : 3903
+
+DISTRICT: PATNA
+   9to10        : 114
+   11to12       : 14
+   Duplicates   : 615
+   Others       : 4949
+   District Total : 5692
+
+DISTRICT: PURBA CHAMPARAN
+   9to10        : 79
+   11to12       : 19
+   Duplicates   : 485
+   Others       : 4165
+   District Total : 4748
+
+DISTRICT: PURNIA
+   9to10        : 57
+   11to12       : 11
+   Duplicates   : 318
+   Others       : 2866
+   District Total : 3252
+
+DISTRICT: ROHTAS
+   9to10        : 60
+   11to12       : 7
+   Duplicates   : 318
+   Others       : 2900
+   District Total : 3285
+
+DISTRICT: SAHARSA
+   9to10        : 25
+   11to12       : 6
+   Duplicates   : 181
+   Others       : 1811
+   District Total : 2023
+
+DISTRICT: SAMASTIPUR
+   9to10        : 47
+   11to12       : 22
+   Duplicates   : 453
+   Others       : 3283
+   District Total : 3805
+
+DISTRICT: SARAN
+   9to10        : 43
+   11to12       : 30
+   Duplicates   : 392
+   Others       : 3418
+   District Total : 3883
+
+DISTRICT: SHEIKHPURA
+   9to10        : 8
+   11to12       : 1
+   Duplicates   : 75
+   Others       : 675
+   District Total : 759
+
+DISTRICT: SHEOHAR
+   9to10        : 5
+   11to12       : 2
+   Duplicates   : 62
+   Others       : 511
+   District Total : 580
+
+DISTRICT: SITAMARHI
+   9to10        : 29
+   11to12       : 6
+   Duplicates   : 313
+   Others       : 2825
+   District Total : 3173
+
+DISTRICT: SIWAN
+   9to10        : 28
+   11to12       : 18
+   Duplicates   : 359
+   Others       : 3132
+   District Total : 3537
+
+DISTRICT: SUPAUL
+   9to10        : 10
+   11to12       : 5
+   Duplicates   : 207
+   Others       : 2449
+   District Total : 2671
+
+DISTRICT: VAISHALI
+   9to10        : 50
+   11to12       : 15
+   Duplicates   : 346
+   Others       : 2930
+   District Total : 3341
+
+STATE TOTAL (BIHAR) : 107157
+
+--------------------------------------------------
+STATE: CHANDIGARH
+--------------------------------------------------
+
+DISTRICT: CHANDIGARH
+   9to10        : 65
+   11to12       : 0
+   Duplicates   : 98
+   Others       : 72
+   District Total : 235
+
+STATE TOTAL (CHANDIGARH) : 235
+
+--------------------------------------------------
+STATE: CHHATTISGARH
+--------------------------------------------------
+
+DISTRICT: BALOD
+   9to10        : 58
+   11to12       : 0
+   Duplicates   : 164
+   Others       : 1418
+   District Total : 1640
+
+DISTRICT: BALODABAZAR
+   9to10        : 90
+   11to12       : 0
+   Duplicates   : 201
+   Others       : 1584
+   District Total : 1875
+
+DISTRICT: BALRAMPUR
+   9to10        : 78
+   11to12       : 0
+   Duplicates   : 121
+   Others       : 2197
+   District Total : 2396
+
+DISTRICT: BASTER
+   9to10        : 86
+   11to12       : 1
+   Duplicates   : 148
+   Others       : 2323
+   District Total : 2558
+
+DISTRICT: BEMETARA
+   9to10        : 84
+   11to12       : 0
+   Duplicates   : 125
+   Others       : 1318
+   District Total : 1527
+
+DISTRICT: BIJAPUR
+   9to10        : 41
+   11to12       : 0
+   Duplicates   : 40
+   Others       : 1037
+   District Total : 1118
+
+DISTRICT: BILASPUR
+   9to10        : 147
+   11to12       : 0
+   Duplicates   : 353
+   Others       : 2186
+   District Total : 2686
+
+DISTRICT: DANTEWADA
+   9to10        : 38
+   11to12       : 0
+   Duplicates   : 43
+   Others       : 841
+   District Total : 922
+
+DISTRICT: DHAMTARI
+   9to10        : 80
+   11to12       : 0
+   Duplicates   : 161
+   Others       : 1538
+   District Total : 1779
+
+DISTRICT: DURG
+   9to10        : 115
+   11to12       : 0
+   Duplicates   : 321
+   Others       : 1443
+   District Total : 1879
+
+DISTRICT: GARIABAND
+   9to10        : 80
+   11to12       : 0
+   Duplicates   : 102
+   Others       : 1516
+   District Total : 1698
+
+DISTRICT: GOURELA PENDRA MARVAHI
+   9to10        : 47
+   11to12       : 0
+   Duplicates   : 62
+   Others       : 887
+   District Total : 996
+
+DISTRICT: JANJGIR - CHAMPA
+   9to10        : 93
+   11to12       : 0
+   Duplicates   : 277
+   Others       : 1548
+   District Total : 1918
+
+DISTRICT: JASHPUR
+   9to10        : 93
+   11to12       : 0
+   Duplicates   : 164
+   Others       : 2468
+   District Total : 2725
+
+DISTRICT: KANKER
+   9to10        : 130
+   11to12       : 7
+   Duplicates   : 170
+   Others       : 2344
+   District Total : 2651
+
+DISTRICT: KAWARDHA
+   9to10        : 115
+   11to12       : 0
+   Duplicates   : 115
+   Others       : 1692
+   District Total : 1922
+
+DISTRICT: KHAIRAGARH-CHUIKHADAN-GANDAI
+   9to10        : 48
+   11to12       : 0
+   Duplicates   : 56
+   Others       : 724
+   District Total : 828
+
+DISTRICT: KONDAGAON
+   9to10        : 67
+   11to12       : 0
+   Duplicates   : 117
+   Others       : 1930
+   District Total : 2114
+
+DISTRICT: KORBA
+   9to10        : 113
+   11to12       : 0
+   Duplicates   : 202
+   Others       : 2246
+   District Total : 2561
+
+DISTRICT: KORIYA
+   9to10        : 29
+   11to12       : 0
+   Duplicates   : 69
+   Others       : 657
+   District Total : 755
+
+DISTRICT: MAHASAMUND
+   9to10        : 93
+   11to12       : 1
+   Duplicates   : 185
+   Others       : 2028
+   District Total : 2307
+
+DISTRICT: MANENDRAGARH-CHIRMIRI-BHARATPUR
+   9to10        : 67
+   11to12       : 0
+   Duplicates   : 81
+   Others       : 921
+   District Total : 1069
+
+DISTRICT: MOHLA-MANPUR-CHOWKI
+   9to10        : 51
+   11to12       : 0
+   Duplicates   : 54
+   Others       : 859
+   District Total : 964
+
+DISTRICT: MUNGELI
+   9to10        : 92
+   11to12       : 0
+   Duplicates   : 141
+   Others       : 1134
+   District Total : 1367
+
+DISTRICT: NARAYANPUR
+   9to10        : 20
+   11to12       : 0
+   Duplicates   : 30
+   Others       : 596
+   District Total : 646
+
+DISTRICT: RAIGARH
+   9to10        : 116
+   11to12       : 0
+   Duplicates   : 211
+   Others       : 2365
+   District Total : 2692
+
+DISTRICT: RAIPUR
+   9to10        : 188
+   11to12       : 0
+   Duplicates   : 461
+   Others       : 2030
+   District Total : 2679
+
+DISTRICT: RAJNANDGAON
+   9to10        : 80
+   11to12       : 0
+   Duplicates   : 165
+   Others       : 1378
+   District Total : 1623
+
+DISTRICT: SAKTI
+   9to10        : 61
+   11to12       : 0
+   Duplicates   : 170
+   Others       : 1343
+   District Total : 1574
+
+DISTRICT: SARANGARH-BILAIGARH
+   9to10        : 64
+   11to12       : 0
+   Duplicates   : 115
+   Others       : 1458
+   District Total : 1637
+
+DISTRICT: SUKMA
+   9to10        : 40
+   11to12       : 0
+   Duplicates   : 28
+   Others       : 988
+   District Total : 1056
+
+DISTRICT: SURAJPUR
+   9to10        : 80
+   11to12       : 0
+   Duplicates   : 147
+   Others       : 2367
+   District Total : 2594
+
+DISTRICT: SURGUJA
+   9to10        : 115
+   11to12       : 0
+   Duplicates   : 153
+   Others       : 2187
+   District Total : 2455
+
+STATE TOTAL (CHHATTISGARH) : 59211
+
+--------------------------------------------------
+STATE: DADRA & NAGAR HAVELI AND DAMAN & DIU
+--------------------------------------------------
+
+DISTRICT: DADRA AND NAGAR HAVELI(DIST)
+   9to10        : 23
+   11to12       : 0
+   Duplicates   : 30
+   Others       : 310
+   District Total : 363
+
+DISTRICT: DAMAN (DIST)
+   9to10        : 19
+   11to12       : 1
+   Duplicates   : 16
+   Others       : 62
+   District Total : 98
+
+DISTRICT: DIU (DIST)
+   9to10        : 2
+   11to12       : 0
+   Duplicates   : 7
+   Others       : 45
+   District Total : 54
+
+STATE TOTAL (DADRA & NAGAR HAVELI AND DAMAN & DIU) : 515
+
+--------------------------------------------------
+STATE: DELHI
+--------------------------------------------------
+
+DISTRICT: CENTRAL
+   9to10        : 13
+   11to12       : 0
+   Duplicates   : 97
+   Others       : 127
+   District Total : 237
+
+DISTRICT: EAST
+   9to10        : 20
+   11to12       : 0
+   Duplicates   : 172
+   Others       : 421
+   District Total : 613
+
+DISTRICT: NEW DELHI
+   9to10        : 13
+   11to12       : 0
+   Duplicates   : 48
+   Others       : 25
+   District Total : 86
+
+DISTRICT: NORTH
+   9to10        : 25
+   11to12       : 0
+   Duplicates   : 98
+   Others       : 245
+   District Total : 368
+
+DISTRICT: NORTH EAST I
+   9to10        : 27
+   11to12       : 0
+   Duplicates   : 59
+   Others       : 360
+   District Total : 446
+
+DISTRICT: NORTH EAST II
+   9to10        : 29
+   11to12       : 0
+   Duplicates   : 96
+   Others       : 332
+   District Total : 457
+
+DISTRICT: NORTH WEST A
+   9to10        : 21
+   11to12       : 0
+   Duplicates   : 174
+   Others       : 376
+   District Total : 571
+
+DISTRICT: NORTH WEST B-I
+   9to10        : 17
+   11to12       : 0
+   Duplicates   : 142
+   Others       : 254
+   District Total : 413
+
+DISTRICT: NORTH WEST B-II
+   9to10        : 14
+   11to12       : 0
+   Duplicates   : 113
+   Others       : 150
+   District Total : 277
+
+DISTRICT: SOUTH
+   9to10        : 22
+   11to12       : 0
+   Duplicates   : 111
+   Others       : 230
+   District Total : 363
+
+DISTRICT: SOUTH EAST
+   9to10        : 18
+   11to12       : 0
+   Duplicates   : 156
+   Others       : 376
+   District Total : 550
+
+DISTRICT: SOUTH WEST A
+   9to10        : 5
+   11to12       : 0
+   Duplicates   : 91
+   Others       : 102
+   District Total : 198
+
+DISTRICT: SOUTH WEST B-I
+   9to10        : 12
+   11to12       : 0
+   Duplicates   : 115
+   Others       : 189
+   District Total : 316
+
+DISTRICT: SOUTH WEST B-II
+   9to10        : 22
+   11to12       : 0
+   Duplicates   : 94
+   Others       : 154
+   District Total : 270
+
+DISTRICT: WEST A
+   9to10        : 17
+   11to12       : 0
+   Duplicates   : 94
+   Others       : 171
+   District Total : 282
+
+DISTRICT: WEST B
+   9to10        : 48
+   11to12       : 0
+   Duplicates   : 180
+   Others       : 348
+   District Total : 576
+
+STATE TOTAL (DELHI) : 6023
+
+--------------------------------------------------
+STATE: GOA
+--------------------------------------------------
+
+DISTRICT: NORTH GOA
+   9to10        : 196
+   11to12       : 47
+   Duplicates   : 5
+   Others       : 501
+   District Total : 749
+
+DISTRICT: SOUTH GOA
+   9to10        : 231
+   11to12       : 63
+   Duplicates   : 5
+   Others       : 546
+   District Total : 845
+
+STATE TOTAL (GOA) : 1594
+
+--------------------------------------------------
+STATE: GUJARAT
+--------------------------------------------------
+
+DISTRICT: AHMEDABAD
+   9to10        : 372
+   11to12       : 93
+   Duplicates   : 896
+   Others       : 3120
+   District Total : 4481
+
+DISTRICT: AMRELI
+   9to10        : 129
+   11to12       : 26
+   Duplicates   : 172
+   Others       : 1058
+   District Total : 1385
+
+DISTRICT: ANAND
+   9to10        : 104
+   11to12       : 14
+   Duplicates   : 239
+   Others       : 1352
+   District Total : 1709
+
+DISTRICT: ARAVALLI
+   9to10        : 108
+   11to12       : 6
+   Duplicates   : 161
+   Others       : 1450
+   District Total : 1725
+
+DISTRICT: BANAS KANTHA
+   9to10        : 160
+   11to12       : 27
+   Duplicates   : 474
+   Others       : 2925
+   District Total : 3586
+
+DISTRICT: BHARUCH
+   9to10        : 133
+   11to12       : 11
+   Duplicates   : 236
+   Others       : 1127
+   District Total : 1507
+
+DISTRICT: BHAVNAGAR
+   9to10        : 122
+   11to12       : 28
+   Duplicates   : 298
+   Others       : 1306
+   District Total : 1754
+
+DISTRICT: BOTAD
+   9to10        : 52
+   11to12       : 6
+   Duplicates   : 91
+   Others       : 348
+   District Total : 497
+
+DISTRICT: CHHOTAUDEPUR
+   9to10        : 75
+   11to12       : 7
+   Duplicates   : 94
+   Others       : 1360
+   District Total : 1536
+
+DISTRICT: DEVBHOOMI DWARKA
+   9to10        : 72
+   11to12       : 12
+   Duplicates   : 107
+   Others       : 803
+   District Total : 994
+
+DISTRICT: DOHAD
+   9to10        : 166
+   11to12       : 7
+   Duplicates   : 277
+   Others       : 1924
+   District Total : 2374
+
+DISTRICT: GANDHINAGAR
+   9to10        : 117
+   11to12       : 44
+   Duplicates   : 263
+   Others       : 1049
+   District Total : 1473
+
+DISTRICT: GIR SOMNATH
+   9to10        : 90
+   11to12       : 14
+   Duplicates   : 149
+   Others       : 875
+   District Total : 1128
+
+DISTRICT: JAMNAGAR
+   9to10        : 132
+   11to12       : 13
+   Duplicates   : 196
+   Others       : 1118
+   District Total : 1459
+
+DISTRICT: JUNAGADH
+   9to10        : 161
+   11to12       : 28
+   Duplicates   : 215
+   Others       : 1267
+   District Total : 1671
+
+DISTRICT: KACHCHH
+   9to10        : 252
+   11to12       : 29
+   Duplicates   : 267
+   Others       : 2117
+   District Total : 2665
+
+DISTRICT: KHEDA
+   9to10        : 166
+   11to12       : 5
+   Duplicates   : 223
+   Others       : 1665
+   District Total : 2059
+
+DISTRICT: MAHESANA
+   9to10        : 133
+   11to12       : 10
+   Duplicates   : 245
+   Others       : 1361
+   District Total : 1749
+
+DISTRICT: MAHISAGAR
+   9to10        : 107
+   11to12       : 9
+   Duplicates   : 150
+   Others       : 1339
+   District Total : 1605
+
+DISTRICT: MORBI
+   9to10        : 110
+   11to12       : 13
+   Duplicates   : 124
+   Others       : 764
+   District Total : 1011
+
+DISTRICT: NARMADA
+   9to10        : 66
+   11to12       : 7
+   Duplicates   : 61
+   Others       : 792
+   District Total : 926
+
+DISTRICT: NAVSARI
+   9to10        : 48
+   11to12       : 14
+   Duplicates   : 189
+   Others       : 906
+   District Total : 1157
+
+DISTRICT: PANCH MAHALS
+   9to10        : 145
+   11to12       : 11
+   Duplicates   : 192
+   Others       : 1566
+   District Total : 1914
+
+DISTRICT: PATAN
+   9to10        : 114
+   11to12       : 15
+   Duplicates   : 140
+   Others       : 1001
+   District Total : 1270
+
+DISTRICT: PORBANDAR
+   9to10        : 36
+   11to12       : 6
+   Duplicates   : 84
+   Others       : 427
+   District Total : 553
+
+DISTRICT: RAJKOT
+   9to10        : 288
+   11to12       : 109
+   Duplicates   : 496
+   Others       : 2095
+   District Total : 2988
+
+DISTRICT: SABAR KANTHA
+   9to10        : 154
+   11to12       : 10
+   Duplicates   : 216
+   Others       : 1499
+   District Total : 1879
+
+DISTRICT: SURAT
+   9to10        : 202
+   11to12       : 64
+   Duplicates   : 821
+   Others       : 2548
+   District Total : 3635
+
+DISTRICT: SURENDRANAGAR
+   9to10        : 147
+   11to12       : 19
+   Duplicates   : 204
+   Others       : 1152
+   District Total : 1522
+
+DISTRICT: TAPI
+   9to10        : 61
+   11to12       : 13
+   Duplicates   : 90
+   Others       : 911
+   District Total : 1075
+
+DISTRICT: THE DANGS
+   9to10        : 41
+   11to12       : 5
+   Duplicates   : 27
+   Others       : 431
+   District Total : 504
+
+DISTRICT: VADODARA
+   9to10        : 170
+   11to12       : 26
+   Duplicates   : 402
+   Others       : 1669
+   District Total : 2267
+
+DISTRICT: VALSAD
+   9to10        : 111
+   11to12       : 19
+   Duplicates   : 211
+   Others       : 1238
+   District Total : 1579
+
+STATE TOTAL (GUJARAT) : 57637
+
+--------------------------------------------------
+STATE: HARYANA
+--------------------------------------------------
+
+DISTRICT: AMBALA
+   9to10        : 113
+   11to12       : 0
+   Duplicates   : 214
+   Others       : 818
+   District Total : 1145
+
+DISTRICT: BHIWANI
+   9to10        : 168
+   11to12       : 0
+   Duplicates   : 311
+   Others       : 753
+   District Total : 1232
+
+DISTRICT: CHARKHI DADRI
+   9to10        : 72
+   11to12       : 0
+   Duplicates   : 164
+   Others       : 311
+   District Total : 547
+
+DISTRICT: FARIDABAD
+   9to10        : 251
+   11to12       : 0
+   Duplicates   : 445
+   Others       : 920
+   District Total : 1616
+
+DISTRICT: FATEHABAD
+   9to10        : 87
+   11to12       : 0
+   Duplicates   : 234
+   Others       : 654
+   District Total : 975
+
+DISTRICT: GURUGRAM
+   9to10        : 97
+   11to12       : 0
+   Duplicates   : 386
+   Others       : 814
+   District Total : 1297
+
+DISTRICT: HISAR
+   9to10        : 271
+   11to12       : 1
+   Duplicates   : 419
+   Others       : 998
+   District Total : 1689
+
+DISTRICT: JHAJJAR
+   9to10        : 123
+   11to12       : 0
+   Duplicates   : 301
+   Others       : 520
+   District Total : 944
+
+DISTRICT: JIND
+   9to10        : 176
+   11to12       : 0
+   Duplicates   : 306
+   Others       : 687
+   District Total : 1169
+
+DISTRICT: KAITHAL
+   9to10        : 82
+   11to12       : 0
+   Duplicates   : 289
+   Others       : 644
+   District Total : 1015
+
+DISTRICT: KARNAL
+   9to10        : 115
+   11to12       : 0
+   Duplicates   : 359
+   Others       : 926
+   District Total : 1400
+
+DISTRICT: KURUKSHETRA
+   9to10        : 75
+   11to12       : 1
+   Duplicates   : 237
+   Others       : 848
+   District Total : 1161
+
+DISTRICT: MAHENDRAGARH
+   9to10        : 85
+   11to12       : 0
+   Duplicates   : 265
+   Others       : 737
+   District Total : 1087
+
+DISTRICT: NUH
+   9to10        : 49
+   11to12       : 0
+   Duplicates   : 206
+   Others       : 945
+   District Total : 1200
+
+DISTRICT: PALWAL
+   9to10        : 141
+   11to12       : 0
+   Duplicates   : 253
+   Others       : 799
+   District Total : 1193
+
+DISTRICT: PANCHKULA
+   9to10        : 46
+   11to12       : 0
+   Duplicates   : 99
+   Others       : 460
+   District Total : 605
+
+DISTRICT: PANIPAT
+   9to10        : 115
+   11to12       : 0
+   Duplicates   : 267
+   Others       : 658
+   District Total : 1040
+
+DISTRICT: REWARI
+   9to10        : 94
+   11to12       : 0
+   Duplicates   : 268
+   Others       : 650
+   District Total : 1012
+
+DISTRICT: ROHTAK
+   9to10        : 142
+   11to12       : 0
+   Duplicates   : 306
+   Others       : 400
+   District Total : 848
+
+DISTRICT: SIRSA
+   9to10        : 120
+   11to12       : 0
+   Duplicates   : 288
+   Others       : 829
+   District Total : 1237
+
+DISTRICT: SONIPAT
+   9to10        : 161
+   11to12       : 0
+   Duplicates   : 417
+   Others       : 799
+   District Total : 1377
+
+DISTRICT: YAMUNANAGAR
+   9to10        : 119
+   11to12       : 0
+   Duplicates   : 242
+   Others       : 1000
+   District Total : 1361
+
+STATE TOTAL (HARYANA) : 25150
+
+--------------------------------------------------
+STATE: HIMACHAL PRADESH
+--------------------------------------------------
+
+DISTRICT: BILASPUR (H.P.)
+   9to10        : 108
+   11to12       : 0
+   Duplicates   : 148
+   Others       : 806
+   District Total : 1062
+
+DISTRICT: CHAMBA
+   9to10        : 125
+   11to12       : 1
+   Duplicates   : 192
+   Others       : 1596
+   District Total : 1914
+
+DISTRICT: HAMIRPUR (H.P.)
+   9to10        : 122
+   11to12       : 1
+   Duplicates   : 171
+   Others       : 702
+   District Total : 996
+
+DISTRICT: KANGRA
+   9to10        : 404
+   11to12       : 1
+   Duplicates   : 545
+   Others       : 2297
+   District Total : 3247
+
+DISTRICT: KINNAUR
+   9to10        : 29
+   11to12       : 0
+   Duplicates   : 39
+   Others       : 248
+   District Total : 316
+
+DISTRICT: KULLU
+   9to10        : 130
+   11to12       : 4
+   Duplicates   : 143
+   Others       : 1015
+   District Total : 1292
+
+DISTRICT: LAHUL & SPITI
+   9to10        : 13
+   11to12       : 0
+   Duplicates   : 30
+   Others       : 229
+   District Total : 272
+
+DISTRICT: MANDI
+   9to10        : 269
+   11to12       : 0
+   Duplicates   : 435
+   Others       : 2319
+   District Total : 3023
+
+DISTRICT: SHIMLA
+   9to10        : 221
+   11to12       : 0
+   Duplicates   : 365
+   Others       : 2115
+   District Total : 2701
+
+DISTRICT: SIRMAUR
+   9to10        : 139
+   11to12       : 0
+   Duplicates   : 216
+   Others       : 1342
+   District Total : 1697
+
+DISTRICT: SOLAN
+   9to10        : 122
+   11to12       : 0
+   Duplicates   : 220
+   Others       : 1122
+   District Total : 1464
+
+DISTRICT: UNA
+   9to10        : 90
+   11to12       : 0
+   Duplicates   : 197
+   Others       : 661
+   District Total : 948
+
+STATE TOTAL (HIMACHAL PRADESH) : 18932
+
+--------------------------------------------------
+STATE: JAMMU & KASHMIR
+--------------------------------------------------
+
+DISTRICT: ANANTNAG
+   9to10        : 225
+   11to12       : 0
+   Duplicates   : 74
+   Others       : 1738
+   District Total : 2037
+
+DISTRICT: BADGAM
+   9to10        : 180
+   11to12       : 0
+   Duplicates   : 56
+   Others       : 1383
+   District Total : 1619
+
+DISTRICT: BANDIPORA
+   9to10        : 77
+   11to12       : 0
+   Duplicates   : 30
+   Others       : 840
+   District Total : 947
+
+DISTRICT: BARAMULA
+   9to10        : 264
+   11to12       : 0
+   Duplicates   : 76
+   Others       : 2097
+   District Total : 2437
+
+DISTRICT: DODA
+   9to10        : 143
+   11to12       : 0
+   Duplicates   : 61
+   Others       : 1365
+   District Total : 1569
+
+DISTRICT: GANDERBAL
+   9to10        : 92
+   11to12       : 0
+   Duplicates   : 24
+   Others       : 615
+   District Total : 731
+
+DISTRICT: JAMMU
+   9to10        : 447
+   11to12       : 1
+   Duplicates   : 242
+   Others       : 1878
+   District Total : 2568
+
+DISTRICT: KATHUA
+   9to10        : 190
+   11to12       : 0
+   Duplicates   : 109
+   Others       : 1555
+   District Total : 1854
+
+DISTRICT: KISHTWAR
+   9to10        : 70
+   11to12       : 0
+   Duplicates   : 26
+   Others       : 865
+   District Total : 961
+
+DISTRICT: KULGAM
+   9to10        : 111
+   11to12       : 0
+   Duplicates   : 30
+   Others       : 921
+   District Total : 1062
+
+DISTRICT: KUPWARA
+   9to10        : 147
+   11to12       : 0
+   Duplicates   : 58
+   Others       : 2016
+   District Total : 2221
+
+DISTRICT: PULWAMA
+   9to10        : 142
+   11to12       : 2
+   Duplicates   : 45
+   Others       : 944
+   District Total : 1133
+
+DISTRICT: PUNCH
+   9to10        : 116
+   11to12       : 0
+   Duplicates   : 46
+   Others       : 1689
+   District Total : 1851
+
+DISTRICT: RAJAURI
+   9to10        : 187
+   11to12       : 0
+   Duplicates   : 96
+   Others       : 1854
+   District Total : 2137
+
+DISTRICT: RAMBAN
+   9to10        : 84
+   11to12       : 0
+   Duplicates   : 24
+   Others       : 953
+   District Total : 1061
+
+DISTRICT: REASI
+   9to10        : 93
+   11to12       : 0
+   Duplicates   : 36
+   Others       : 1150
+   District Total : 1279
+
+DISTRICT: SAMBA
+   9to10        : 103
+   11to12       : 0
+   Duplicates   : 66
+   Others       : 569
+   District Total : 738
+
+DISTRICT: SHOPIAN
+   9to10        : 92
+   11to12       : 0
+   Duplicates   : 20
+   Others       : 585
+   District Total : 697
+
+DISTRICT: SRINAGAR
+   9to10        : 239
+   11to12       : 1
+   Duplicates   : 74
+   Others       : 748
+   District Total : 1062
+
+DISTRICT: UDHAMPUR
+   9to10        : 171
+   11to12       : 0
+   Duplicates   : 65
+   Others       : 1600
+   District Total : 1836
+
+STATE TOTAL (JAMMU & KASHMIR) : 29800
+
+--------------------------------------------------
+STATE: JHARKHAND
+--------------------------------------------------
+
+DISTRICT: BOKARO
+   9to10        : 158
+   11to12       : 30
+   Duplicates   : 96
+   Others       : 2183
+   District Total : 2467
+
+DISTRICT: CHATRA
+   9to10        : 95
+   11to12       : 11
+   Duplicates   : 60
+   Others       : 1976
+   District Total : 2142
+
+DISTRICT: DEOGHAR
+   9to10        : 108
+   11to12       : 6
+   Duplicates   : 71
+   Others       : 2246
+   District Total : 2431
+
+DISTRICT: DHANBAD
+   9to10        : 171
+   11to12       : 32
+   Duplicates   : 108
+   Others       : 2436
+   District Total : 2747
+
+DISTRICT: DUMKA
+   9to10        : 118
+   11to12       : 7
+   Duplicates   : 59
+   Others       : 2579
+   District Total : 2763
+
+DISTRICT: GARHWA
+   9to10        : 114
+   11to12       : 12
+   Duplicates   : 64
+   Others       : 1598
+   District Total : 1788
+
+DISTRICT: GIRIDIH
+   9to10        : 203
+   11to12       : 13
+   Duplicates   : 106
+   Others       : 3905
+   District Total : 4227
+
+DISTRICT: GODDA
+   9to10        : 104
+   11to12       : 11
+   Duplicates   : 73
+   Others       : 1806
+   District Total : 1994
+
+DISTRICT: GUMLA
+   9to10        : 150
+   11to12       : 10
+   Duplicates   : 53
+   Others       : 1874
+   District Total : 2087
+
+DISTRICT: HAZARIBAG
+   9to10        : 264
+   11to12       : 23
+   Duplicates   : 114
+   Others       : 2146
+   District Total : 2547
+
+DISTRICT: JAMTARA
+   9to10        : 64
+   11to12       : 5
+   Duplicates   : 23
+   Others       : 1148
+   District Total : 1240
+
+DISTRICT: KHUNTI
+   9to10        : 90
+   11to12       : 6
+   Duplicates   : 30
+   Others       : 1011
+   District Total : 1137
+
+DISTRICT: KODARMA
+   9to10        : 89
+   11to12       : 5
+   Duplicates   : 50
+   Others       : 951
+   District Total : 1095
+
+DISTRICT: LATEHAR
+   9to10        : 69
+   11to12       : 2
+   Duplicates   : 44
+   Others       : 1288
+   District Total : 1403
+
+DISTRICT: LOHARDAGA
+   9to10        : 64
+   11to12       : 5
+   Duplicates   : 26
+   Others       : 714
+   District Total : 809
+
+DISTRICT: PAKAUR
+   9to10        : 46
+   11to12       : 4
+   Duplicates   : 37
+   Others       : 1177
+   District Total : 1264
+
+DISTRICT: PALAMU
+   9to10        : 176
+   11to12       : 22
+   Duplicates   : 82
+   Others       : 2811
+   District Total : 3091
+
+DISTRICT: PASHCHIMI SINGHBHUM
+   9to10        : 138
+   11to12       : 12
+   Duplicates   : 88
+   Others       : 2252
+   District Total : 2490
+
+DISTRICT: PURBI SINGHBHUM
+   9to10        : 212
+   11to12       : 25
+   Duplicates   : 122
+   Others       : 2281
+   District Total : 2640
+
+DISTRICT: RAMGARH
+   9to10        : 105
+   11to12       : 13
+   Duplicates   : 58
+   Others       : 941
+   District Total : 1117
+
+DISTRICT: RANCHI
+   9to10        : 409
+   11to12       : 50
+   Duplicates   : 170
+   Others       : 3208
+   District Total : 3837
+
+DISTRICT: SAHIBGANJ
+   9to10        : 104
+   11to12       : 7
+   Duplicates   : 40
+   Others       : 1471
+   District Total : 1622
+
+DISTRICT: SARAIKELA-KHARSAWAN
+   9to10        : 83
+   11to12       : 10
+   Duplicates   : 67
+   Others       : 1621
+   District Total : 1781
+
+DISTRICT: SIMDEGA
+   9to10        : 96
+   11to12       : 8
+   Duplicates   : 36
+   Others       : 1100
+   District Total : 1240
+
+STATE TOTAL (JHARKHAND) : 49959
+
+--------------------------------------------------
+STATE: KARNATAKA
+--------------------------------------------------
+
+DISTRICT: BAGALKOT
+   9to10        : 495
+   11to12       : 97
+   Duplicates   : 57
+   Others       : 1870
+   District Total : 2519
+
+DISTRICT: BALLARI
+   9to10        : 354
+   11to12       : 71
+   Duplicates   : 12
+   Others       : 1065
+   District Total : 1502
+
+DISTRICT: BELAGAVI
+   9to10        : 552
+   11to12       : 138
+   Duplicates   : 16
+   Others       : 1855
+   District Total : 2561
+
+DISTRICT: BELAGAVI CHIKKODI
+   9to10        : 638
+   11to12       : 168
+   Duplicates   : 34
+   Others       : 2539
+   District Total : 3379
+
+DISTRICT: BENGALURU RURAL
+   9to10        : 313
+   11to12       : 65
+   Duplicates   : 29
+   Others       : 1319
+   District Total : 1726
+
+DISTRICT: BENGALURU U NORTH
+   9to10        : 1147
+   11to12       : 282
+   Duplicates   : 114
+   Others       : 1432
+   District Total : 2975
+
+DISTRICT: BENGALURU U SOUTH
+   9to10        : 1394
+   11to12       : 331
+   Duplicates   : 411
+   Others       : 2194
+   District Total : 4330
+
+DISTRICT: BIDAR
+   9to10        : 618
+   11to12       : 167
+   Duplicates   : 6
+   Others       : 2258
+   District Total : 3049
+
+DISTRICT: CHAMARAJANAGARA
+   9to10        : 235
+   11to12       : 57
+   Duplicates   : 2
+   Others       : 1004
+   District Total : 1298
+
+DISTRICT: CHIKKABALLAPURA
+   9to10        : 321
+   11to12       : 85
+   Duplicates   : 15
+   Others       : 1858
+   District Total : 2279
+
+DISTRICT: CHIKKAMANGALURU
+   9to10        : 322
+   11to12       : 80
+   Duplicates   : 39
+   Others       : 1807
+   District Total : 2248
+
+DISTRICT: CHITRADURGA
+   9to10        : 471
+   11to12       : 83
+   Duplicates   : 52
+   Others       : 2048
+   District Total : 2654
+
+DISTRICT: DAKSHINA KANNADA
+   9to10        : 544
+   11to12       : 151
+   Duplicates   : 64
+   Others       : 1550
+   District Total : 2309
+
+DISTRICT: DAVANAGERE
+   9to10        : 472
+   11to12       : 109
+   Duplicates   : 51
+   Others       : 1727
+   District Total : 2359
+
+DISTRICT: DHARWAD
+   9to10        : 476
+   11to12       : 152
+   Duplicates   : 25
+   Others       : 1161
+   District Total : 1814
+
+DISTRICT: GADAG
+   9to10        : 322
+   11to12       : 93
+   Duplicates   : 10
+   Others       : 892
+   District Total : 1317
+
+DISTRICT: HASSAN
+   9to10        : 498
+   11to12       : 101
+   Duplicates   : 83
+   Others       : 2838
+   District Total : 3520
+
+DISTRICT: HAVERI
+   9to10        : 488
+   11to12       : 124
+   Duplicates   : 17
+   Others       : 1865
+   District Total : 2494
+
+DISTRICT: KALBURGI
+   9to10        : 944
+   11to12       : 222
+   Duplicates   : 13
+   Others       : 3072
+   District Total : 4251
+
+DISTRICT: KODAGU
+   9to10        : 143
+   11to12       : 26
+   Duplicates   : 42
+   Others       : 542
+   District Total : 753
+
+DISTRICT: KOLAR
+   9to10        : 387
+   11to12       : 69
+   Duplicates   : 56
+   Others       : 2219
+   District Total : 2731
+
+DISTRICT: KOPPAL
+   9to10        : 364
+   11to12       : 82
+   Duplicates   : 34
+   Others       : 1293
+   District Total : 1773
+
+DISTRICT: MANDYA
+   9to10        : 428
+   11to12       : 63
+   Duplicates   : 98
+   Others       : 2150
+   District Total : 2739
+
+DISTRICT: MYSURU
+   9to10        : 671
+   11to12       : 136
+   Duplicates   : 144
+   Others       : 2638
+   District Total : 3589
+
+DISTRICT: RAICHUR
+   9to10        : 466
+   11to12       : 107
+   Duplicates   : 66
+   Others       : 2099
+   District Total : 2738
+
+DISTRICT: RAMANAGARA
+   9to10        : 323
+   11to12       : 60
+   Duplicates   : 27
+   Others       : 1582
+   District Total : 1992
+
+DISTRICT: SHIVAMOGGA
+   9to10        : 450
+   11to12       : 59
+   Duplicates   : 80
+   Others       : 2346
+   District Total : 2935
+
+DISTRICT: TUMAKURU
+   9to10        : 483
+   11to12       : 134
+   Duplicates   : 35
+   Others       : 2569
+   District Total : 3221
+
+DISTRICT: TUMAKURU MADHUGIRI
+   9to10        : 273
+   11to12       : 46
+   Duplicates   : 31
+   Others       : 1472
+   District Total : 1822
+
+DISTRICT: UDUPI
+   9to10        : 249
+   11to12       : 40
+   Duplicates   : 70
+   Others       : 978
+   District Total : 1337
+
+DISTRICT: UTTARA KANNADA
+   9to10        : 205
+   11to12       : 52
+   Duplicates   : 9
+   Others       : 1091
+   District Total : 1357
+
+DISTRICT: UTTARA KANNADA SIRSI
+   9to10        : 166
+   11to12       : 29
+   Duplicates   : 23
+   Others       : 1258
+   District Total : 1476
+
+DISTRICT: VIJAYANAGARA
+   9to10        : 364
+   11to12       : 91
+   Duplicates   : 9
+   Others       : 1352
+   District Total : 1816
+
+DISTRICT: VIJAYAPURA
+   9to10        : 679
+   11to12       : 151
+   Duplicates   : 75
+   Others       : 3054
+   District Total : 3959
+
+DISTRICT: YADAGIRI
+   9to10        : 296
+   11to12       : 78
+   Duplicates   : 15
+   Others       : 1329
+   District Total : 1718
+
+STATE TOTAL (KARNATAKA) : 84540
+
+--------------------------------------------------
+STATE: KENDRIYA VIDYALAYA SANGHATHAN
+--------------------------------------------------
+
+DISTRICT: AGRA REGION
+   9to10        : 1
+   11to12       : 0
+   Duplicates   : 37
+   Others       : 1
+   District Total : 39
+
+DISTRICT: AHMEDABAD REGION
+   9to10        : 5
+   11to12       : 0
+   Duplicates   : 42
+   Others       : 1
+   District Total : 48
+
+DISTRICT: BENGALURU REGION
+   9to10        : 16
+   11to12       : 0
+   Duplicates   : 35
+   Others       : 2
+   District Total : 53
+
+DISTRICT: BHOPAL REGION
+   9to10        : 8
+   11to12       : 0
+   Duplicates   : 57
+   Others       : 3
+   District Total : 68
+
+DISTRICT: BHUBANESWAR REGION
+   9to10        : 15
+   11to12       : 0
+   Duplicates   : 51
+   Others       : 10
+   District Total : 76
+
+DISTRICT: CHANDIGARH REGION
+   9to10        : 7
+   11to12       : 0
+   Duplicates   : 49
+   Others       : 1
+   District Total : 57
+
+DISTRICT: CHENNAI REGION
+   9to10        : 4
+   11to12       : 0
+   Duplicates   : 47
+   Others       : 1
+   District Total : 52
+
+DISTRICT: DEHRADUN REGION
+   9to10        : 2
+   11to12       : 0
+   Duplicates   : 43
+   Others       : 1
+   District Total : 46
+
+DISTRICT: DELHI REGION
+   9to10        : 2
+   11to12       : 0
+   Duplicates   : 44
+   Others       : 0
+   District Total : 46
+
+DISTRICT: ERNAKULAM REGION
+   9to10        : 1
+   11to12       : 0
+   Duplicates   : 38
+   Others       : 1
+   District Total : 40
+
+DISTRICT: GURUGRAM REGION
+   9to10        : 8
+   11to12       : 0
+   Duplicates   : 51
+   Others       : 2
+   District Total : 61
+
+DISTRICT: GUWAHATI REGION
+   9to10        : 4
+   11to12       : 0
+   Duplicates   : 38
+   Others       : 0
+   District Total : 42
+
+DISTRICT: HYDERABAD REGION
+   9to10        : 15
+   11to12       : 0
+   Duplicates   : 55
+   Others       : 3
+   District Total : 73
+
+DISTRICT: JABALPUR REGION
+   9to10        : 5
+   11to12       : 0
+   Duplicates   : 42
+   Others       : 4
+   District Total : 51
+
+DISTRICT: JAIPUR REGION
+   9to10        : 10
+   11to12       : 0
+   Duplicates   : 67
+   Others       : 1
+   District Total : 78
+
+DISTRICT: JAMMU REGION
+   9to10        : 8
+   11to12       : 0
+   Duplicates   : 29
+   Others       : 4
+   District Total : 41
+
+DISTRICT: KOLKATA REGION
+   9to10        : 8
+   11to12       : 0
+   Duplicates   : 56
+   Others       : 0
+   District Total : 64
+
+DISTRICT: LUCKNOW REGION
+   9to10        : 5
+   11to12       : 0
+   Duplicates   : 43
+   Others       : 0
+   District Total : 48
+
+DISTRICT: MUMBAI REGION
+   9to10        : 5
+   11to12       : 0
+   Duplicates   : 59
+   Others       : 1
+   District Total : 65
+
+DISTRICT: PATNA REGION
+   9to10        : 13
+   11to12       : 0
+   Duplicates   : 36
+   Others       : 2
+   District Total : 51
+
+DISTRICT: RAIPUR REGION
+   9to10        : 2
+   11to12       : 0
+   Duplicates   : 34
+   Others       : 1
+   District Total : 37
+
+DISTRICT: RANCHI REGION
+   9to10        : 9
+   11to12       : 0
+   Duplicates   : 32
+   Others       : 0
+   District Total : 41
+
+DISTRICT: SILCHAR REGION
+   9to10        : 4
+   11to12       : 0
+   Duplicates   : 24
+   Others       : 3
+   District Total : 31
+
+DISTRICT: TINSUKIA REGION
+   9to10        : 11
+   11to12       : 0
+   Duplicates   : 29
+   Others       : 2
+   District Total : 42
+
+DISTRICT: VARANASI REGION
+   9to10        : 7
+   11to12       : 0
+   Duplicates   : 29
+   Others       : 2
+   District Total : 38
+
+STATE TOTAL (KENDRIYA VIDYALAYA SANGHATHAN) : 1288
+
+--------------------------------------------------
+STATE: KERALA
+--------------------------------------------------
+
+DISTRICT: ALAPPUZHA
+   9to10        : 122
+   11to12       : 6
+   Duplicates   : 178
+   Others       : 739
+   District Total : 1045
+
+DISTRICT: ERNAKULAM
+   9to10        : 221
+   11to12       : 10
+   Duplicates   : 350
+   Others       : 857
+   District Total : 1438
+
+DISTRICT: IDUKKI
+   9to10        : 107
+   11to12       : 1
+   Duplicates   : 113
+   Others       : 509
+   District Total : 730
+
+DISTRICT: KANNUR
+   9to10        : 115
+   11to12       : 6
+   Duplicates   : 212
+   Others       : 1333
+   District Total : 1666
+
+DISTRICT: KASARAGOD
+   9to10        : 103
+   11to12       : 0
+   Duplicates   : 133
+   Others       : 555
+   District Total : 791
+
+DISTRICT: KOLLAM
+   9to10        : 131
+   11to12       : 0
+   Duplicates   : 237
+   Others       : 941
+   District Total : 1309
+
+DISTRICT: KOTTAYAM
+   9to10        : 170
+   11to12       : 3
+   Duplicates   : 223
+   Others       : 779
+   District Total : 1175
+
+DISTRICT: KOZHIKODE
+   9to10        : 116
+   11to12       : 9
+   Duplicates   : 210
+   Others       : 1349
+   District Total : 1684
+
+DISTRICT: MALAPPURAM
+   9to10        : 195
+   11to12       : 9
+   Duplicates   : 275
+   Others       : 1514
+   District Total : 1993
+
+DISTRICT: PALAKKAD
+   9to10        : 102
+   11to12       : 1
+   Duplicates   : 208
+   Others       : 989
+   District Total : 1300
+
+DISTRICT: PATHANAMTHITTA
+   9to10        : 101
+   11to12       : 2
+   Duplicates   : 151
+   Others       : 684
+   District Total : 938
+
+DISTRICT: THIRUVANANTHAPURAM
+   9to10        : 149
+   11to12       : 5
+   Duplicates   : 288
+   Others       : 1039
+   District Total : 1481
+
+DISTRICT: THRISSUR
+   9to10        : 142
+   11to12       : 3
+   Duplicates   : 290
+   Others       : 858
+   District Total : 1293
+
+DISTRICT: WAYANAD
+   9to10        : 54
+   11to12       : 1
+   Duplicates   : 73
+   Others       : 308
+   District Total : 436
+
+STATE TOTAL (KERALA) : 17279
+
+--------------------------------------------------
+STATE: LADAKH
+--------------------------------------------------
+
+DISTRICT: KARGIL
+   9to10        : 64
+   11to12       : 1
+   Duplicates   : 25
+   Others       : 551
+   District Total : 641
+
+DISTRICT: LEH (LADAKH)
+   9to10        : 49
+   11to12       : 0
+   Duplicates   : 23
+   Others       : 372
+   District Total : 444
+
+STATE TOTAL (LADAKH) : 1085
+
+--------------------------------------------------
+STATE: LAKSHADWEEP
+--------------------------------------------------
+
+DISTRICT: LAKSHADWEEP
+   9to10        : 0
+   11to12       : 0
+   Duplicates   : 9
+   Others       : 34
+   District Total : 43
+
+STATE TOTAL (LAKSHADWEEP) : 43
+
+--------------------------------------------------
+STATE: MADHYA PRADESH
+--------------------------------------------------
+
+DISTRICT: AGAR MALWA
+   9to10        : 63
+   11to12       : 0
+   Duplicates   : 70
+   Others       : 1393
+   District Total : 1526
+
+DISTRICT: ALIRAJPUR
+   9to10        : 58
+   11to12       : 0
+   Duplicates   : 61
+   Others       : 2518
+   District Total : 2637
+
+DISTRICT: ANUPPUR
+   9to10        : 85
+   11to12       : 0
+   Duplicates   : 125
+   Others       : 1789
+   District Total : 1999
+
+DISTRICT: ASHOKNAGAR
+   9to10        : 109
+   11to12       : 0
+   Duplicates   : 79
+   Others       : 1894
+   District Total : 2082
+
+DISTRICT: BALAGHAT
+   9to10        : 166
+   11to12       : 0
+   Duplicates   : 218
+   Others       : 3412
+   District Total : 3796
+
+DISTRICT: BARWANI
+   9to10        : 124
+   11to12       : 0
+   Duplicates   : 124
+   Others       : 3430
+   District Total : 3678
+
+DISTRICT: BETUL
+   9to10        : 189
+   11to12       : 3
+   Duplicates   : 234
+   Others       : 3235
+   District Total : 3661
+
+DISTRICT: BHIND
+   9to10        : 189
+   11to12       : 0
+   Duplicates   : 234
+   Others       : 3469
+   District Total : 3892
+
+DISTRICT: BHOPAL
+   9to10        : 219
+   11to12       : 1
+   Duplicates   : 552
+   Others       : 3049
+   District Total : 3821
+
+DISTRICT: BURHANPUR
+   9to10        : 58
+   11to12       : 0
+   Duplicates   : 100
+   Others       : 919
+   District Total : 1077
+
+DISTRICT: CHHATARPUR
+   9to10        : 199
+   11to12       : 0
+   Duplicates   : 199
+   Others       : 3743
+   District Total : 4141
+
+DISTRICT: CHHINDWARA
+   9to10        : 190
+   11to12       : 0
+   Duplicates   : 256
+   Others       : 3821
+   District Total : 4267
+
+DISTRICT: DAMOH
+   9to10        : 110
+   11to12       : 0
+   Duplicates   : 122
+   Others       : 2578
+   District Total : 2810
+
+DISTRICT: DATIA
+   9to10        : 114
+   11to12       : 0
+   Duplicates   : 100
+   Others       : 1622
+   District Total : 1836
+
+DISTRICT: DEWAS
+   9to10        : 187
+   11to12       : 0
+   Duplicates   : 269
+   Others       : 3185
+   District Total : 3641
+
+DISTRICT: DHAR
+   9to10        : 259
+   11to12       : 0
+   Duplicates   : 297
+   Others       : 4964
+   District Total : 5520
+
+DISTRICT: DINDORI
+   9to10        : 76
+   11to12       : 0
+   Duplicates   : 92
+   Others       : 2047
+   District Total : 2215
+
+DISTRICT: GUNA
+   9to10        : 157
+   11to12       : 0
+   Duplicates   : 125
+   Others       : 2973
+   District Total : 3255
+
+DISTRICT: GWALIOR
+   9to10        : 268
+   11to12       : 0
+   Duplicates   : 362
+   Others       : 3595
+   District Total : 4225
+
+DISTRICT: HARDA
+   9to10        : 69
+   11to12       : 0
+   Duplicates   : 102
+   Others       : 1015
+   District Total : 1186
+
+DISTRICT: HOSHANGABAD
+   9to10        : 146
+   11to12       : 0
+   Duplicates   : 245
+   Others       : 2125
+   District Total : 2516
+
+DISTRICT: INDORE
+   9to10        : 246
+   11to12       : 0
+   Duplicates   : 721
+   Others       : 4134
+   District Total : 5101
+
+DISTRICT: JABALPUR
+   9to10        : 170
+   11to12       : 1
+   Duplicates   : 367
+   Others       : 3243
+   District Total : 3781
+
+DISTRICT: JHABUA
+   9to10        : 94
+   11to12       : 0
+   Duplicates   : 99
+   Others       : 2759
+   District Total : 2952
+
+DISTRICT: KATNI
+   9to10        : 129
+   11to12       : 0
+   Duplicates   : 170
+   Others       : 2383
+   District Total : 2682
+
+DISTRICT: KHANDWA
+   9to10        : 134
+   11to12       : 0
+   Duplicates   : 150
+   Others       : 2049
+   District Total : 2333
+
+DISTRICT: KHARGONE
+   9to10        : 221
+   11to12       : 0
+   Duplicates   : 212
+   Others       : 4277
+   District Total : 4710
+
+DISTRICT: MAIHAR
+   9to10        : 74
+   11to12       : 0
+   Duplicates   : 103
+   Others       : 1561
+   District Total : 1738
+
+DISTRICT: MANDLA
+   9to10        : 144
+   11to12       : 0
+   Duplicates   : 118
+   Others       : 2921
+   District Total : 3183
+
+DISTRICT: MANDSAUR
+   9to10        : 167
+   11to12       : 0
+   Duplicates   : 189
+   Others       : 2696
+   District Total : 3052
+
+DISTRICT: MAUGANJ
+   9to10        : 53
+   11to12       : 0
+   Duplicates   : 69
+   Others       : 1666
+   District Total : 1788
+
+DISTRICT: MORENA
+   9to10        : 213
+   11to12       : 0
+   Duplicates   : 267
+   Others       : 3676
+   District Total : 4156
+
+DISTRICT: NARSIMHAPUR
+   9to10        : 135
+   11to12       : 0
+   Duplicates   : 166
+   Others       : 2037
+   District Total : 2338
+
+DISTRICT: NEEMUCH
+   9to10        : 98
+   11to12       : 0
+   Duplicates   : 126
+   Others       : 1696
+   District Total : 1920
+
+DISTRICT: NIWARI
+   9to10        : 52
+   11to12       : 0
+   Duplicates   : 40
+   Others       : 807
+   District Total : 899
+
+DISTRICT: PANDHURNA
+   9to10        : 48
+   11to12       : 0
+   Duplicates   : 66
+   Others       : 597
+   District Total : 711
+
+DISTRICT: PANNA
+   9to10        : 117
+   11to12       : 0
+   Duplicates   : 100
+   Others       : 2971
+   District Total : 3188
+
+DISTRICT: RAISEN
+   9to10        : 190
+   11to12       : 0
+   Duplicates   : 174
+   Others       : 3025
+   District Total : 3389
+
+DISTRICT: RAJGARH
+   9to10        : 251
+   11to12       : 0
+   Duplicates   : 192
+   Others       : 3497
+   District Total : 3940
+
+DISTRICT: RATLAM
+   9to10        : 161
+   11to12       : 0
+   Duplicates   : 193
+   Others       : 2765
+   District Total : 3119
+
+DISTRICT: REWA
+   9to10        : 185
+   11to12       : 0
+   Duplicates   : 292
+   Others       : 4559
+   District Total : 5036
+
+DISTRICT: SAGAR
+   9to10        : 279
+   11to12       : 0
+   Duplicates   : 284
+   Others       : 4032
+   District Total : 4595
+
+DISTRICT: SATNA
+   9to10        : 168
+   11to12       : 0
+   Duplicates   : 232
+   Others       : 3290
+   District Total : 3690
+
+DISTRICT: SEHORE
+   9to10        : 219
+   11to12       : 0
+   Duplicates   : 266
+   Others       : 2842
+   District Total : 3327
+
+DISTRICT: SEONI
+   9to10        : 140
+   11to12       : 0
+   Duplicates   : 156
+   Others       : 3409
+   District Total : 3705
+
+DISTRICT: SHAHDOL
+   9to10        : 122
+   11to12       : 0
+   Duplicates   : 128
+   Others       : 2508
+   District Total : 2758
+
+DISTRICT: SHAJAPUR
+   9to10        : 131
+   11to12       : 1
+   Duplicates   : 164
+   Others       : 2067
+   District Total : 2363
+
+DISTRICT: SHEOPUR
+   9to10        : 59
+   11to12       : 0
+   Duplicates   : 62
+   Others       : 1519
+   District Total : 1640
+
+DISTRICT: SHIVPURI
+   9to10        : 226
+   11to12       : 0
+   Duplicates   : 173
+   Others       : 3655
+   District Total : 4054
+
+DISTRICT: SIDHI
+   9to10        : 167
+   11to12       : 0
+   Duplicates   : 157
+   Others       : 2945
+   District Total : 3269
+
+DISTRICT: SINGRAULI
+   9to10        : 123
+   11to12       : 0
+   Duplicates   : 132
+   Others       : 2532
+   District Total : 2787
+
+DISTRICT: TIKAMGARH
+   9to10        : 119
+   11to12       : 0
+   Duplicates   : 82
+   Others       : 2128
+   District Total : 2329
+
+DISTRICT: UJJAIN
+   9to10        : 223
+   11to12       : 0
+   Duplicates   : 312
+   Others       : 3285
+   District Total : 3820
+
+DISTRICT: UMARIA
+   9to10        : 94
+   11to12       : 0
+   Duplicates   : 90
+   Others       : 1363
+   District Total : 1547
+
+DISTRICT: VIDISHA
+   9to10        : 186
+   11to12       : 0
+   Duplicates   : 198
+   Others       : 3204
+   District Total : 3588
+
+STATE TOTAL (MADHYA PRADESH) : 167269
+
+--------------------------------------------------
+STATE: MAHARASHTRA
+--------------------------------------------------
+
+DISTRICT: AHMADNAGAR
+   9to10        : 730
+   11to12       : 115
+   Duplicates   : 418
+   Others       : 4296
+   District Total : 5559
+
+DISTRICT: AKOLA
+   9to10        : 296
+   11to12       : 62
+   Duplicates   : 200
+   Others       : 1376
+   District Total : 1934
+
+DISTRICT: AMRAVATI
+   9to10        : 502
+   11to12       : 51
+   Duplicates   : 290
+   Others       : 2156
+   District Total : 2999
+
+DISTRICT: BHANDARA
+   9to10        : 180
+   11to12       : 29
+   Duplicates   : 141
+   Others       : 1028
+   District Total : 1378
+
+DISTRICT: BID
+   9to10        : 494
+   11to12       : 78
+   Duplicates   : 288
+   Others       : 3098
+   District Total : 3958
+
+DISTRICT: BULDANA
+   9to10        : 349
+   11to12       : 95
+   Duplicates   : 271
+   Others       : 1890
+   District Total : 2605
+
+DISTRICT: CHANDRAPUR
+   9to10        : 362
+   11to12       : 78
+   Duplicates   : 198
+   Others       : 2072
+   District Total : 2710
+
+DISTRICT: CHHATRAPATI SAMBHAJINAGAR
+   9to10        : 715
+   11to12       : 148
+   Duplicates   : 513
+   Others       : 3679
+   District Total : 5055
+
+DISTRICT: DHARASHIV
+   9to10        : 361
+   11to12       : 42
+   Duplicates   : 106
+   Others       : 1414
+   District Total : 1923
+
+DISTRICT: DHULE
+   9to10        : 334
+   11to12       : 21
+   Duplicates   : 184
+   Others       : 1540
+   District Total : 2079
+
+DISTRICT: GADCHIROLI
+   9to10        : 217
+   11to12       : 37
+   Duplicates   : 148
+   Others       : 1724
+   District Total : 2126
+
+DISTRICT: GONDIYA
+   9to10        : 167
+   11to12       : 45
+   Duplicates   : 198
+   Others       : 1333
+   District Total : 1743
+
+DISTRICT: HINGOLI
+   9to10        : 171
+   11to12       : 50
+   Duplicates   : 117
+   Others       : 1087
+   District Total : 1425
+
+DISTRICT: JALGAON
+   9to10        : 637
+   11to12       : 55
+   Duplicates   : 268
+   Others       : 2584
+   District Total : 3544
+
+DISTRICT: JALNA
+   9to10        : 319
+   11to12       : 83
+   Duplicates   : 243
+   Others       : 1978
+   District Total : 2623
+
+DISTRICT: KOLHAPUR
+   9to10        : 772
+   11to12       : 72
+   Duplicates   : 250
+   Others       : 2782
+   District Total : 3876
+
+DISTRICT: LATUR
+   9to10        : 522
+   11to12       : 76
+   Duplicates   : 241
+   Others       : 2010
+   District Total : 2849
+
+DISTRICT: MUMBAI (SUBURBAN)
+   9to10        : 277
+   11to12       : 0
+   Duplicates   : 0
+   Others       : 2510
+   District Total : 2787
+
+DISTRICT: MUMBAI II
+   9to10        : 1100
+   11to12       : 166
+   Duplicates   : 457
+   Others       : 213
+   District Total : 1936
+
+DISTRICT: NAGPUR
+   9to10        : 764
+   11to12       : 98
+   Duplicates   : 494
+   Others       : 3022
+   District Total : 4378
+
+DISTRICT: NANDED
+   9to10        : 569
+   11to12       : 87
+   Duplicates   : 255
+   Others       : 3127
+   District Total : 4038
+
+DISTRICT: NANDURBAR
+   9to10        : 314
+   11to12       : 19
+   Duplicates   : 111
+   Others       : 1722
+   District Total : 2166
+
+DISTRICT: NASHIK
+   9to10        : 886
+   11to12       : 113
+   Duplicates   : 423
+   Others       : 4496
+   District Total : 5918
+
+DISTRICT: PALGHAR
+   9to10        : 528
+   11to12       : 62
+   Duplicates   : 193
+   Others       : 2853
+   District Total : 3636
+
+DISTRICT: PARBHANI
+   9to10        : 351
+   11to12       : 119
+   Duplicates   : 152
+   Others       : 1645
+   District Total : 2267
+
+DISTRICT: PUNE
+   9to10        : 1306
+   11to12       : 176
+   Duplicates   : 814
+   Others       : 5730
+   District Total : 8026
+
+DISTRICT: RAIGARH (MAHARASHTRA)
+   9to10        : 477
+   11to12       : 26
+   Duplicates   : 202
+   Others       : 3243
+   District Total : 3948
+
+DISTRICT: RATNAGIRI
+   9to10        : 308
+   11to12       : 26
+   Duplicates   : 141
+   Others       : 2967
+   District Total : 3442
+
+DISTRICT: SANGLI
+   9to10        : 526
+   11to12       : 70
+   Duplicates   : 203
+   Others       : 2338
+   District Total : 3137
+
+DISTRICT: SATARA
+   9to10        : 587
+   11to12       : 43
+   Duplicates   : 212
+   Others       : 3105
+   District Total : 3947
+
+DISTRICT: SINDHUDURG
+   9to10        : 182
+   11to12       : 18
+   Duplicates   : 57
+   Others       : 1539
+   District Total : 1796
+
+DISTRICT: SOLAPUR
+   9to10        : 687
+   11to12       : 76
+   Duplicates   : 351
+   Others       : 3852
+   District Total : 4966
+
+DISTRICT: THANE
+   9to10        : 1107
+   11to12       : 123
+   Duplicates   : 447
+   Others       : 3582
+   District Total : 5259
+
+DISTRICT: WARDHA
+   9to10        : 222
+   11to12       : 41
+   Duplicates   : 100
+   Others       : 1186
+   District Total : 1549
+
+DISTRICT: WASHIM
+   9to10        : 187
+   11to12       : 34
+   Duplicates   : 166
+   Others       : 1074
+   District Total : 1461
+
+DISTRICT: YAVATMAL
+   9to10        : 440
+   11to12       : 86
+   Duplicates   : 287
+   Others       : 2649
+   District Total : 3462
+
+STATE TOTAL (MAHARASHTRA) : 116505
+
+--------------------------------------------------
+STATE: MANIPUR
+--------------------------------------------------
+
+DISTRICT: BISHNUPUR
+   9to10        : 90
+   11to12       : 2
+   Duplicates   : 17
+   Others       : 287
+   District Total : 396
+
+DISTRICT: CHANDEL
+   9to10        : 21
+   11to12       : 1
+   Duplicates   : 6
+   Others       : 213
+   District Total : 241
+
+DISTRICT: CHURACHANDPUR
+   9to10        : 85
+   11to12       : 4
+   Duplicates   : 15
+   Others       : 403
+   District Total : 507
+
+DISTRICT: IMPHAL EAST
+   9to10        : 129
+   11to12       : 10
+   Duplicates   : 42
+   Others       : 451
+   District Total : 632
+
+DISTRICT: IMPHAL WEST
+   9to10        : 186
+   11to12       : 30
+   Duplicates   : 39
+   Others       : 436
+   District Total : 691
+
+DISTRICT: JIRIBAM
+   9to10        : 13
+   11to12       : 0
+   Duplicates   : 3
+   Others       : 110
+   District Total : 126
+
+DISTRICT: KAKCHING
+   9to10        : 56
+   11to12       : 3
+   Duplicates   : 6
+   Others       : 147
+   District Total : 212
+
+DISTRICT: KAMJONG
+   9to10        : 21
+   11to12       : 0
+   Duplicates   : 3
+   Others       : 148
+   District Total : 172
+
+DISTRICT: KANGPOKPI
+   9to10        : 64
+   11to12       : 2
+   Duplicates   : 18
+   Others       : 462
+   District Total : 546
+
+DISTRICT: NONEY
+   9to10        : 22
+   11to12       : 1
+   Duplicates   : 3
+   Others       : 139
+   District Total : 165
+
+DISTRICT: PHERZAWL
+   9to10        : 21
+   11to12       : 0
+   Duplicates   : 2
+   Others       : 118
+   District Total : 141
+
+DISTRICT: SENAPATI
+   9to10        : 56
+   11to12       : 4
+   Duplicates   : 13
+   Others       : 308
+   District Total : 381
+
+DISTRICT: TAMENGLONG
+   9to10        : 27
+   11to12       : 1
+   Duplicates   : 7
+   Others       : 255
+   District Total : 290
+
+DISTRICT: TENGNOUPAL
+   9to10        : 22
+   11to12       : 2
+   Duplicates   : 5
+   Others       : 138
+   District Total : 167
+
+DISTRICT: THOUBAL
+   9to10        : 93
+   11to12       : 7
+   Duplicates   : 21
+   Others       : 342
+   District Total : 463
+
+DISTRICT: UKHRUL
+   9to10        : 63
+   11to12       : 0
+   Duplicates   : 11
+   Others       : 200
+   District Total : 274
+
+STATE TOTAL (MANIPUR) : 5404
+
+--------------------------------------------------
+STATE: MEGHALAYA
+--------------------------------------------------
+
+DISTRICT: EAST GARO HILLS
+   9to10        : 49
+   11to12       : 6
+   Duplicates   : 9
+   Others       : 695
+   District Total : 759
+
+DISTRICT: EAST JAINTIA HILLS
+   9to10        : 57
+   11to12       : 5
+   Duplicates   : 8
+   Others       : 653
+   District Total : 723
+
+DISTRICT: EAST KHASI HILLS
+   9to10        : 452
+   11to12       : 90
+   Duplicates   : 55
+   Others       : 2429
+   District Total : 3026
+
+DISTRICT: EASTERN WEST KHASI HILLS
+   9to10        : 55
+   11to12       : 8
+   Duplicates   : 6
+   Others       : 614
+   District Total : 683
+
+DISTRICT: NORTH GARO HILLS
+   9to10        : 67
+   11to12       : 6
+   Duplicates   : 9
+   Others       : 835
+   District Total : 917
+
+DISTRICT: RI BHOI
+   9to10        : 156
+   11to12       : 13
+   Duplicates   : 21
+   Others       : 1171
+   District Total : 1361
+
+DISTRICT: SOUTH GARO HILLS
+   9to10        : 58
+   11to12       : 7
+   Duplicates   : 9
+   Others       : 1015
+   District Total : 1089
+
+DISTRICT: SOUTH WEST GARO HILLS
+   9to10        : 72
+   11to12       : 2
+   Duplicates   : 7
+   Others       : 744
+   District Total : 825
+
+DISTRICT: SOUTH WEST KHASI HILLS
+   9to10        : 94
+   11to12       : 12
+   Duplicates   : 10
+   Others       : 946
+   District Total : 1062
+
+DISTRICT: WEST GARO HILLS
+   9to10        : 245
+   11to12       : 32
+   Duplicates   : 53
+   Others       : 2224
+   District Total : 2554
+
+DISTRICT: WEST JAINTIA HILLS
+   9to10        : 119
+   11to12       : 19
+   Duplicates   : 20
+   Others       : 1143
+   District Total : 1301
+
+DISTRICT: WEST KHASI HILLS
+   9to10        : 82
+   11to12       : 14
+   Duplicates   : 8
+   Others       : 1147
+   District Total : 1251
+
+STATE TOTAL (MEGHALAYA) : 15551
+
+--------------------------------------------------
+STATE: MIZORAM
+--------------------------------------------------
+
+DISTRICT: AIZAWL
+   9to10        : 207
+   11to12       : 79
+   Duplicates   : 3
+   Others       : 734
+   District Total : 1023
+
+DISTRICT: CHAMPHAI
+   9to10        : 57
+   11to12       : 15
+   Duplicates   : 0
+   Others       : 213
+   District Total : 285
+
+DISTRICT: HNAHTHIAL
+   9to10        : 23
+   11to12       : 10
+   Duplicates   : 0
+   Others       : 121
+   District Total : 154
+
+DISTRICT: KHAWZAWL
+   9to10        : 29
+   11to12       : 10
+   Duplicates   : 1
+   Others       : 108
+   District Total : 148
+
+DISTRICT: KOLASIB
+   9to10        : 50
+   11to12       : 11
+   Duplicates   : 0
+   Others       : 251
+   District Total : 312
+
+DISTRICT: LAWNGTLAI
+   9to10        : 67
+   11to12       : 25
+   Duplicates   : 2
+   Others       : 524
+   District Total : 618
+
+DISTRICT: LUNGLEI
+   9to10        : 88
+   11to12       : 25
+   Duplicates   : 5
+   Others       : 510
+   District Total : 628
+
+DISTRICT: MAMIT
+   9to10        : 57
+   11to12       : 11
+   Duplicates   : 0
+   Others       : 333
+   District Total : 401
+
+DISTRICT: SAIHA
+   9to10        : 43
+   11to12       : 14
+   Duplicates   : 3
+   Others       : 222
+   District Total : 282
+
+DISTRICT: SAITUAL
+   9to10        : 50
+   11to12       : 13
+   Duplicates   : 1
+   Others       : 154
+   District Total : 218
+
+DISTRICT: SERCHHIP
+   9to10        : 49
+   11to12       : 14
+   Duplicates   : 2
+   Others       : 188
+   District Total : 253
+
+STATE TOTAL (MIZORAM) : 4322
+
+--------------------------------------------------
+STATE: NAGALAND
+--------------------------------------------------
+
+DISTRICT: DIMAPUR
+   9to10        : 142
+   11to12       : 0
+   Duplicates   : 72
+   Others       : 364
+   District Total : 578
+
+DISTRICT: KIPHIRE
+   9to10        : 28
+   11to12       : 0
+   Duplicates   : 5
+   Others       : 123
+   District Total : 156
+
+DISTRICT: KOHIMA
+   9to10        : 64
+   11to12       : 0
+   Duplicates   : 42
+   Others       : 204
+   District Total : 310
+
+DISTRICT: LONGLENG
+   9to10        : 22
+   11to12       : 0
+   Duplicates   : 2
+   Others       : 91
+   District Total : 115
+
+DISTRICT: MOKOKCHUNG
+   9to10        : 55
+   11to12       : 0
+   Duplicates   : 20
+   Others       : 214
+   District Total : 289
+
+DISTRICT: MON
+   9to10        : 51
+   11to12       : 0
+   Duplicates   : 13
+   Others       : 265
+   District Total : 329
+
+DISTRICT: PEREN
+   9to10        : 26
+   11to12       : 0
+   Duplicates   : 13
+   Others       : 142
+   District Total : 181
+
+DISTRICT: PHEK
+   9to10        : 53
+   11to12       : 0
+   Duplicates   : 11
+   Others       : 195
+   District Total : 259
+
+DISTRICT: TUENSANG
+   9to10        : 50
+   11to12       : 0
+   Duplicates   : 9
+   Others       : 211
+   District Total : 270
+
+DISTRICT: WOKHA
+   9to10        : 39
+   11to12       : 0
+   Duplicates   : 8
+   Others       : 180
+   District Total : 227
+
+DISTRICT: ZUNHEBOTO
+   9to10        : 45
+   11to12       : 0
+   Duplicates   : 12
+   Others       : 242
+   District Total : 299
+
+STATE TOTAL (NAGALAND) : 3013
+
+--------------------------------------------------
+STATE: NAVODAYA VIDYALAYA SAMITI
+--------------------------------------------------
+
+DISTRICT: BHOPAL REGION
+   9to10        : 1
+   11to12       : 0
+   Duplicates   : 112
+   Others       : 0
+   District Total : 113
+
+DISTRICT: CHANDIGARH REGION
+   9to10        : 2
+   11to12       : 0
+   Duplicates   : 56
+   Others       : 0
+   District Total : 58
+
+DISTRICT: HYDERABAD REGION
+   9to10        : 1
+   11to12       : 0
+   Duplicates   : 76
+   Others       : 6
+   District Total : 83
+
+DISTRICT: JAIPUR REGION
+   9to10        : 0
+   11to12       : 0
+   Duplicates   : 58
+   Others       : 3
+   District Total : 61
+
+DISTRICT: LUCKNOW REGION
+   9to10        : 1
+   11to12       : 0
+   Duplicates   : 88
+   Others       : 0
+   District Total : 89
+
+DISTRICT: PATNA REGION
+   9to10        : 6
+   11to12       : 0
+   Duplicates   : 77
+   Others       : 0
+   District Total : 83
+
+DISTRICT: PUNE REGION
+   9to10        : 1
+   11to12       : 0
+   Duplicates   : 72
+   Others       : 0
+   District Total : 73
+
+DISTRICT: SHILLONG REGION 
+   9to10        : 17
+   11to12       : 0
+   Duplicates   : 82
+   Others       : 7
+   District Total : 106
+
+STATE TOTAL (NAVODAYA VIDYALAYA SAMITI) : 666
+
+--------------------------------------------------
+STATE: ODISHA
+--------------------------------------------------
+
+DISTRICT: ANGUL
+   9to10        : 268
+   11to12       : 57
+   Duplicates   : 23
+   Others       : 1722
+   District Total : 2070
+
+DISTRICT: BALASORE
+   9to10        : 566
+   11to12       : 141
+   Duplicates   : 25
+   Others       : 3001
+   District Total : 3733
+
+DISTRICT: BARAGARH
+   9to10        : 330
+   11to12       : 75
+   Duplicates   : 21
+   Others       : 1780
+   District Total : 2206
+
+DISTRICT: BHADRAK
+   9to10        : 340
+   11to12       : 77
+   Duplicates   : 18
+   Others       : 2000
+   District Total : 2435
+
+DISTRICT: BOLANGIR
+   9to10        : 381
+   11to12       : 86
+   Duplicates   : 39
+   Others       : 2295
+   District Total : 2801
+
+DISTRICT: BOUDH
+   9to10        : 75
+   11to12       : 20
+   Duplicates   : 7
+   Others       : 844
+   District Total : 946
+
+DISTRICT: CUTTACK
+   9to10        : 552
+   11to12       : 128
+   Duplicates   : 34
+   Others       : 2746
+   District Total : 3460
+
+DISTRICT: DEOGARH
+   9to10        : 87
+   11to12       : 19
+   Duplicates   : 10
+   Others       : 609
+   District Total : 725
+
+DISTRICT: DHENKANAL
+   9to10        : 272
+   11to12       : 63
+   Duplicates   : 14
+   Others       : 1599
+   District Total : 1948
+
+DISTRICT: GAJAPATI
+   9to10        : 154
+   11to12       : 23
+   Duplicates   : 21
+   Others       : 1259
+   District Total : 1457
+
+DISTRICT: GANJAM
+   9to10        : 636
+   11to12       : 125
+   Duplicates   : 66
+   Others       : 3768
+   District Total : 4595
+
+DISTRICT: JAGATSINGHPUR
+   9to10        : 274
+   11to12       : 53
+   Duplicates   : 15
+   Others       : 1564
+   District Total : 1906
+
+DISTRICT: JAJPUR
+   9to10        : 473
+   11to12       : 108
+   Duplicates   : 19
+   Others       : 2418
+   District Total : 3018
+
+DISTRICT: JHARSUGUDA
+   9to10        : 128
+   11to12       : 24
+   Duplicates   : 26
+   Others       : 704
+   District Total : 882
+
+DISTRICT: KALAHANDI
+   9to10        : 320
+   11to12       : 72
+   Duplicates   : 52
+   Others       : 2475
+   District Total : 2919
+
+DISTRICT: KANDHAMAL
+   9to10        : 211
+   11to12       : 31
+   Duplicates   : 27
+   Others       : 1855
+   District Total : 2124
+
+DISTRICT: KENDRAPARA
+   9to10        : 366
+   11to12       : 87
+   Duplicates   : 14
+   Others       : 2053
+   District Total : 2520
+
+DISTRICT: KEONJHAR
+   9to10        : 482
+   11to12       : 68
+   Duplicates   : 40
+   Others       : 2899
+   District Total : 3489
+
+DISTRICT: KHURDHA
+   9to10        : 355
+   11to12       : 146
+   Duplicates   : 63
+   Others       : 2035
+   District Total : 2599
+
+DISTRICT: KORAPUT
+   9to10        : 277
+   11to12       : 42
+   Duplicates   : 45
+   Others       : 2584
+   District Total : 2948
+
+DISTRICT: MALKANGIRI
+   9to10        : 125
+   11to12       : 19
+   Duplicates   : 23
+   Others       : 1298
+   District Total : 1465
+
+DISTRICT: MAYURBHANJ
+   9to10        : 642
+   11to12       : 126
+   Duplicates   : 42
+   Others       : 4384
+   District Total : 5194
+
+DISTRICT: NABARANGPUR
+   9to10        : 223
+   11to12       : 35
+   Duplicates   : 26
+   Others       : 1839
+   District Total : 2123
+
+DISTRICT: NAYAGARH
+   9to10        : 244
+   11to12       : 53
+   Duplicates   : 10
+   Others       : 1257
+   District Total : 1564
+
+DISTRICT: NUAPADA
+   9to10        : 152
+   11to12       : 29
+   Duplicates   : 19
+   Others       : 1052
+   District Total : 1252
+
+DISTRICT: PURI
+   9to10        : 370
+   11to12       : 91
+   Duplicates   : 22
+   Others       : 2269
+   District Total : 2752
+
+DISTRICT: RAYAGADA
+   9to10        : 215
+   11to12       : 37
+   Duplicates   : 37
+   Others       : 1984
+   District Total : 2273
+
+DISTRICT: SAMBALPUR
+   9to10        : 226
+   11to12       : 54
+   Duplicates   : 32
+   Others       : 1483
+   District Total : 1795
+
+DISTRICT: SONEPUR
+   9to10        : 135
+   11to12       : 47
+   Duplicates   : 9
+   Others       : 1019
+   District Total : 1210
+
+DISTRICT: SUNDERGARH
+   9to10        : 416
+   11to12       : 83
+   Duplicates   : 71
+   Others       : 2739
+   District Total : 3309
+
+STATE TOTAL (ODISHA) : 71718
+
+--------------------------------------------------
+STATE: PUDUCHERRY
+--------------------------------------------------
+
+DISTRICT: KARAIKAL
+   9to10        : 39
+   11to12       : 0
+   Duplicates   : 36
+   Others       : 114
+   District Total : 189
+
+DISTRICT: MAHE
+   9to10        : 10
+   11to12       : 0
+   Duplicates   : 6
+   Others       : 18
+   District Total : 34
+
+DISTRICT: PONDICHERRY
+   9to10        : 119
+   11to12       : 3
+   Duplicates   : 154
+   Others       : 306
+   District Total : 582
+
+DISTRICT: YANAM
+   9to10        : 17
+   11to12       : 3
+   Duplicates   : 0
+   Others       : 17
+   District Total : 37
+
+STATE TOTAL (PUDUCHERRY) : 842
+
+--------------------------------------------------
+STATE: PUNJAB
+--------------------------------------------------
+
+DISTRICT: AMRITSAR
+   9to10        : 336
+   11to12       : 10
+   Duplicates   : 372
+   Others       : 1925
+   District Total : 2643
+
+DISTRICT: BARNALA
+   9to10        : 75
+   11to12       : 4
+   Duplicates   : 120
+   Others       : 350
+   District Total : 549
+
+DISTRICT: BATHINDA
+   9to10        : 148
+   11to12       : 12
+   Duplicates   : 261
+   Others       : 866
+   District Total : 1287
+
+DISTRICT: FARIDKOT
+   9to10        : 76
+   11to12       : 2
+   Duplicates   : 108
+   Others       : 447
+   District Total : 633
+
+DISTRICT: FATEHGARH SAHIB
+   9to10        : 67
+   11to12       : 2
+   Duplicates   : 119
+   Others       : 700
+   District Total : 888
+
+DISTRICT: FAZILKA
+   9to10        : 126
+   11to12       : 3
+   Duplicates   : 156
+   Others       : 894
+   District Total : 1179
+
+DISTRICT: FIROZPUR
+   9to10        : 117
+   11to12       : 7
+   Duplicates   : 179
+   Others       : 979
+   District Total : 1282
+
+DISTRICT: GURDASPUR
+   9to10        : 257
+   11to12       : 11
+   Duplicates   : 307
+   Others       : 1839
+   District Total : 2414
+
+DISTRICT: HOSHIARPUR
+   9to10        : 285
+   11to12       : 12
+   Duplicates   : 292
+   Others       : 1786
+   District Total : 2375
+
+DISTRICT: JALANDHAR
+   9to10        : 323
+   11to12       : 19
+   Duplicates   : 384
+   Others       : 1879
+   District Total : 2605
+
+DISTRICT: KAPURTHALA
+   9to10        : 135
+   11to12       : 7
+   Duplicates   : 171
+   Others       : 898
+   District Total : 1211
+
+DISTRICT: LUDHIANA
+   9to10        : 550
+   11to12       : 7
+   Duplicates   : 662
+   Others       : 2151
+   District Total : 3370
+
+DISTRICT: MALERKOTLA
+   9to10        : 55
+   11to12       : 4
+   Duplicates   : 79
+   Others       : 306
+   District Total : 444
+
+DISTRICT: MANSA
+   9to10        : 97
+   11to12       : 6
+   Duplicates   : 153
+   Others       : 720
+   District Total : 976
+
+DISTRICT: MOGA
+   9to10        : 122
+   11to12       : 2
+   Duplicates   : 208
+   Others       : 647
+   District Total : 979
+
+DISTRICT: MOHALI
+   9to10        : 164
+   11to12       : 3
+   Duplicates   : 177
+   Others       : 787
+   District Total : 1131
+
+DISTRICT: MUKTSAR
+   9to10        : 105
+   11to12       : 4
+   Duplicates   : 173
+   Others       : 630
+   District Total : 912
+
+DISTRICT: NAWANSHAHR
+   9to10        : 98
+   11to12       : 3
+   Duplicates   : 135
+   Others       : 629
+   District Total : 865
+
+DISTRICT: PATHANKOT
+   9to10        : 101
+   11to12       : 3
+   Duplicates   : 113
+   Others       : 715
+   District Total : 932
+
+DISTRICT: PATIALA
+   9to10        : 258
+   11to12       : 4
+   Duplicates   : 340
+   Others       : 1578
+   District Total : 2180
+
+DISTRICT: RUPNAGAR
+   9to10        : 95
+   11to12       : 2
+   Duplicates   : 125
+   Others       : 951
+   District Total : 1173
+
+DISTRICT: SANGRUR
+   9to10        : 154
+   11to12       : 8
+   Duplicates   : 250
+   Others       : 826
+   District Total : 1238
+
+DISTRICT: TARAN TARAN
+   9to10        : 172
+   11to12       : 8
+   Duplicates   : 207
+   Others       : 959
+   District Total : 1346
+
+STATE TOTAL (PUNJAB) : 32612
+
+--------------------------------------------------
+STATE: RAJASTHAN
+--------------------------------------------------
+
+DISTRICT: AJMER
+   9to10        : 158
+   11to12       : 0
+   Duplicates   : 622
+   Others       : 1898
+   District Total : 2678
+
+DISTRICT: ALWAR
+   9to10        : 265
+   11to12       : 0
+   Duplicates   : 801
+   Others       : 2090
+   District Total : 3156
+
+DISTRICT: BALOTARA
+   9to10        : 56
+   11to12       : 0
+   Duplicates   : 517
+   Others       : 1721
+   District Total : 2294
+
+DISTRICT: BANSWARA
+   9to10        : 99
+   11to12       : 0
+   Duplicates   : 639
+   Others       : 3579
+   District Total : 4317
+
+DISTRICT: BARAN
+   9to10        : 121
+   11to12       : 0
+   Duplicates   : 479
+   Others       : 1738
+   District Total : 2338
+
+DISTRICT: BARMER
+   9to10        : 65
+   11to12       : 0
+   Duplicates   : 809
+   Others       : 3132
+   District Total : 4006
+
+DISTRICT: BEAWAR
+   9to10        : 105
+   11to12       : 0
+   Duplicates   : 385
+   Others       : 1361
+   District Total : 1851
+
+DISTRICT: BHARATPUR
+   9to10        : 218
+   11to12       : 0
+   Duplicates   : 625
+   Others       : 1226
+   District Total : 2069
+
+DISTRICT: BHILWARA
+   9to10        : 134
+   11to12       : 0
+   Duplicates   : 743
+   Others       : 3412
+   District Total : 4289
+
+DISTRICT: BIKANER
+   9to10        : 269
+   11to12       : 0
+   Duplicates   : 913
+   Others       : 2797
+   District Total : 3979
+
+DISTRICT: BUNDI
+   9to10        : 113
+   11to12       : 0
+   Duplicates   : 407
+   Others       : 1501
+   District Total : 2021
+
+DISTRICT: CHITTAURGARH
+   9to10        : 119
+   11to12       : 0
+   Duplicates   : 558
+   Others       : 2075
+   District Total : 2752
+
+DISTRICT: CHURU
+   9to10        : 234
+   11to12       : 0
+   Duplicates   : 1016
+   Others       : 1680
+   District Total : 2930
+
+DISTRICT: DAUSA
+   9to10        : 198
+   11to12       : 0
+   Duplicates   : 749
+   Others       : 1901
+   District Total : 2848
+
+DISTRICT: DEEG
+   9to10        : 103
+   11to12       : 0
+   Duplicates   : 397
+   Others       : 1049
+   District Total : 1549
+
+DISTRICT: DHAULPUR
+   9to10        : 135
+   11to12       : 0
+   Duplicates   : 489
+   Others       : 1343
+   District Total : 1967
+
+DISTRICT: DIDWANA-KUCHAMAN
+   9to10        : 144
+   11to12       : 0
+   Duplicates   : 803
+   Others       : 1630
+   District Total : 2577
+
+DISTRICT: DUNGARPUR
+   9to10        : 69
+   11to12       : 0
+   Duplicates   : 537
+   Others       : 2802
+   District Total : 3408
+
+DISTRICT: GANGANAGAR
+   9to10        : 186
+   11to12       : 0
+   Duplicates   : 842
+   Others       : 2263
+   District Total : 3291
+
+DISTRICT: HANUMANGARH
+   9to10        : 209
+   11to12       : 0
+   Duplicates   : 789
+   Others       : 1299
+   District Total : 2297
+
+DISTRICT: JAIPUR
+   9to10        : 954
+   11to12       : 1
+   Duplicates   : 2649
+   Others       : 5890
+   District Total : 9494
+
+DISTRICT: JAISALMER
+   9to10        : 44
+   11to12       : 0
+   Duplicates   : 346
+   Others       : 1538
+   District Total : 1928
+
+DISTRICT: JALOR
+   9to10        : 136
+   11to12       : 0
+   Duplicates   : 677
+   Others       : 2169
+   District Total : 2982
+
+DISTRICT: JHALAWAR
+   9to10        : 98
+   11to12       : 0
+   Duplicates   : 421
+   Others       : 1837
+   District Total : 2356
+
+DISTRICT: JHUNJHUNU
+   9to10        : 263
+   11to12       : 0
+   Duplicates   : 1087
+   Others       : 1779
+   District Total : 3129
+
+DISTRICT: JODHPUR
+   9to10        : 377
+   11to12       : 0
+   Duplicates   : 1180
+   Others       : 3387
+   District Total : 4944
+
+DISTRICT: KARAULI
+   9to10        : 197
+   11to12       : 0
+   Duplicates   : 588
+   Others       : 1693
+   District Total : 2478
+
+DISTRICT: KHAIRTHAL-TIJARA
+   9to10        : 122
+   11to12       : 0
+   Duplicates   : 430
+   Others       : 1018
+   District Total : 1570
+
+DISTRICT: KOTA
+   9to10        : 215
+   11to12       : 0
+   Duplicates   : 658
+   Others       : 1678
+   District Total : 2551
+
+DISTRICT: KOTPUTLI-BEHROR
+   9to10        : 205
+   11to12       : 0
+   Duplicates   : 666
+   Others       : 1165
+   District Total : 2036
+
+DISTRICT: NAGAUR
+   9to10        : 167
+   11to12       : 0
+   Duplicates   : 719
+   Others       : 1933
+   District Total : 2819
+
+DISTRICT: PALI
+   9to10        : 120
+   11to12       : 0
+   Duplicates   : 616
+   Others       : 1704
+   District Total : 2440
+
+DISTRICT: PHALODI
+   9to10        : 73
+   11to12       : 0
+   Duplicates   : 348
+   Others       : 1343
+   District Total : 1764
+
+DISTRICT: PRATAPGARH (RAJ.)
+   9to10        : 39
+   11to12       : 0
+   Duplicates   : 343
+   Others       : 1795
+   District Total : 2177
+
+DISTRICT: RAJSAMAND
+   9to10        : 62
+   11to12       : 0
+   Duplicates   : 478
+   Others       : 1842
+   District Total : 2382
+
+DISTRICT: SALUMBAR
+   9to10        : 23
+   11to12       : 0
+   Duplicates   : 221
+   Others       : 1147
+   District Total : 1391
+
+DISTRICT: SAWAI MADHOPUR
+   9to10        : 200
+   11to12       : 0
+   Duplicates   : 553
+   Others       : 1439
+   District Total : 2192
+
+DISTRICT: SIKAR
+   9to10        : 328
+   11to12       : 1
+   Duplicates   : 1352
+   Others       : 2387
+   District Total : 4068
+
+DISTRICT: SIROHI
+   9to10        : 63
+   11to12       : 0
+   Duplicates   : 340
+   Others       : 1095
+   District Total : 1498
+
+DISTRICT: TONK
+   9to10        : 150
+   11to12       : 0
+   Duplicates   : 548
+   Others       : 1984
+   District Total : 2682
+
+DISTRICT: UDAIPUR
+   9to10        : 118
+   11to12       : 0
+   Duplicates   : 891
+   Others       : 3451
+   District Total : 4460
+
+STATE TOTAL (RAJASTHAN) : 117958
+
+--------------------------------------------------
+STATE: SIKKIM
+--------------------------------------------------
+
+DISTRICT: GANGTOK
+   9to10        : 21
+   11to12       : 0
+   Duplicates   : 32
+   Others       : 229
+   District Total : 282
+
+DISTRICT: GYALSHING
+   9to10        : 19
+   11to12       : 0
+   Duplicates   : 20
+   Others       : 172
+   District Total : 211
+
+DISTRICT: MANGAN
+   9to10        : 13
+   11to12       : 0
+   Duplicates   : 8
+   Others       : 103
+   District Total : 124
+
+DISTRICT: NAMCHI
+   9to10        : 39
+   11to12       : 0
+   Duplicates   : 29
+   Others       : 349
+   District Total : 417
+
+DISTRICT: PAKYONG
+   9to10        : 29
+   11to12       : 0
+   Duplicates   : 19
+   Others       : 171
+   District Total : 219
+
+DISTRICT: SORENG
+   9to10        : 24
+   11to12       : 0
+   Duplicates   : 15
+   Others       : 133
+   District Total : 172
+
+STATE TOTAL (SIKKIM) : 1425
+
+--------------------------------------------------
+STATE: TAMILNADU
+--------------------------------------------------
+
+DISTRICT: ARIYALUR
+   9to10        : 87
+   11to12       : 0
+   Duplicates   : 98
+   Others       : 617
+   District Total : 802
+
+DISTRICT: CHENGALPATTU
+   9to10        : 160
+   11to12       : 1
+   Duplicates   : 339
+   Others       : 1074
+   District Total : 1574
+
+DISTRICT: CHENNAI (EXT. GCC)
+   9to10        : 328
+   11to12       : 8
+   Duplicates   : 797
+   Others       : 1211
+   District Total : 2344
+
+DISTRICT: COIMBATORE
+   9to10        : 199
+   11to12       : 1
+   Duplicates   : 477
+   Others       : 1462
+   District Total : 2139
+
+DISTRICT: CUDDALORE
+   9to10        : 211
+   11to12       : 0
+   Duplicates   : 289
+   Others       : 1767
+   District Total : 2267
+
+DISTRICT: DHARMAPURI
+   9to10        : 151
+   11to12       : 0
+   Duplicates   : 191
+   Others       : 1307
+   District Total : 1649
+
+DISTRICT: DINDIGUL
+   9to10        : 153
+   11to12       : 0
+   Duplicates   : 252
+   Others       : 1618
+   District Total : 2023
+
+DISTRICT: ERODE
+   9to10        : 145
+   11to12       : 0
+   Duplicates   : 265
+   Others       : 1404
+   District Total : 1814
+
+DISTRICT: KALLAKURICHI
+   9to10        : 104
+   11to12       : 0
+   Duplicates   : 138
+   Others       : 940
+   District Total : 1182
+
+DISTRICT: KANCHEEPURAM
+   9to10        : 83
+   11to12       : 0
+   Duplicates   : 156
+   Others       : 699
+   District Total : 938
+
+DISTRICT: KANNIYAKUMARI
+   9to10        : 200
+   11to12       : 0
+   Duplicates   : 293
+   Others       : 762
+   District Total : 1255
+
+DISTRICT: KARUR
+   9to10        : 94
+   11to12       : 0
+   Duplicates   : 118
+   Others       : 876
+   District Total : 1088
+
+DISTRICT: KRISHNAGIRI
+   9to10        : 225
+   11to12       : 0
+   Duplicates   : 231
+   Others       : 1634
+   District Total : 2090
+
+DISTRICT: MADURAI
+   9to10        : 175
+   11to12       : 0
+   Duplicates   : 368
+   Others       : 1772
+   District Total : 2315
+
+DISTRICT: MAYILADUTHURAI
+   9to10        : 75
+   11to12       : 0
+   Duplicates   : 104
+   Others       : 669
+   District Total : 848
+
+DISTRICT: NAGAPATTINAM
+   9to10        : 66
+   11to12       : 0
+   Duplicates   : 79
+   Others       : 559
+   District Total : 704
+
+DISTRICT: NAMAKKAL
+   9to10        : 112
+   11to12       : 0
+   Duplicates   : 240
+   Others       : 1053
+   District Total : 1405
+
+DISTRICT: PERAMBALUR
+   9to10        : 69
+   11to12       : 0
+   Duplicates   : 84
+   Others       : 385
+   District Total : 538
+
+DISTRICT: PUDUKKOTTAI
+   9to10        : 160
+   11to12       : 0
+   Duplicates   : 196
+   Others       : 1624
+   District Total : 1980
+
+DISTRICT: RAMANATHAPURAM
+   9to10        : 105
+   11to12       : 0
+   Duplicates   : 178
+   Others       : 1258
+   District Total : 1541
+
+DISTRICT: RANIPET
+   9to10        : 91
+   11to12       : 1
+   Duplicates   : 138
+   Others       : 864
+   District Total : 1094
+
+DISTRICT: SALEM
+   9to10        : 235
+   11to12       : 0
+   Duplicates   : 357
+   Others       : 1930
+   District Total : 2522
+
+DISTRICT: SIVAGANGAI
+   9to10        : 129
+   11to12       : 0
+   Duplicates   : 179
+   Others       : 1329
+   District Total : 1637
+
+DISTRICT: TENKASI
+   9to10        : 87
+   11to12       : 0
+   Duplicates   : 176
+   Others       : 1071
+   District Total : 1334
+
+DISTRICT: THANJAVUR
+   9to10        : 193
+   11to12       : 1
+   Duplicates   : 255
+   Others       : 1643
+   District Total : 2092
+
+DISTRICT: THE NILGIRIS
+   9to10        : 103
+   11to12       : 0
+   Duplicates   : 114
+   Others       : 510
+   District Total : 727
+
+DISTRICT: THENI
+   9to10        : 64
+   11to12       : 0
+   Duplicates   : 157
+   Others       : 748
+   District Total : 969
+
+DISTRICT: THOOTHUKKUDI
+   9to10        : 111
+   11to12       : 1
+   Duplicates   : 230
+   Others       : 1553
+   District Total : 1895
+
+DISTRICT: TIRUCHIRAPPALLI
+   9to10        : 209
+   11to12       : 1
+   Duplicates   : 311
+   Others       : 1623
+   District Total : 2144
+
+DISTRICT: TIRUNELVELI
+   9to10        : 114
+   11to12       : 0
+   Duplicates   : 217
+   Others       : 1226
+   District Total : 1557
+
+DISTRICT: TIRUPATHUR
+   9to10        : 87
+   11to12       : 0
+   Duplicates   : 148
+   Others       : 777
+   District Total : 1012
+
+DISTRICT: TIRUPPUR
+   9to10        : 148
+   11to12       : 0
+   Duplicates   : 273
+   Others       : 1567
+   District Total : 1988
+
+DISTRICT: TIRUVALLUR
+   9to10        : 217
+   11to12       : 1
+   Duplicates   : 308
+   Others       : 1543
+   District Total : 2069
+
+DISTRICT: TIRUVANNAMALAI
+   9to10        : 257
+   11to12       : 0
+   Duplicates   : 295
+   Others       : 2039
+   District Total : 2591
+
+DISTRICT: TIRUVARUR
+   9to10        : 102
+   11to12       : 0
+   Duplicates   : 139
+   Others       : 1050
+   District Total : 1291
+
+DISTRICT: VELLORE
+   9to10        : 111
+   11to12       : 0
+   Duplicates   : 170
+   Others       : 1028
+   District Total : 1309
+
+DISTRICT: VILLUPURAM
+   9to10        : 181
+   11to12       : 0
+   Duplicates   : 215
+   Others       : 1455
+   District Total : 1851
+
+DISTRICT: VIRUDHUNAGAR
+   9to10        : 145
+   11to12       : 0
+   Duplicates   : 248
+   Others       : 1381
+   District Total : 1774
+
+STATE TOTAL (TAMILNADU) : 60352
+
+--------------------------------------------------
+STATE: TELANGANA
+--------------------------------------------------
+
+DISTRICT: ADILABAD
+   9to10        : 229
+   11to12       : 36
+   Duplicates   : 40
+   Others       : 1487
+   District Total : 1792
+
+DISTRICT: BHADRADRI KOTHAGUDEM
+   9to10        : 282
+   11to12       : 54
+   Duplicates   : 50
+   Others       : 1801
+   District Total : 2187
+
+DISTRICT: HANUMAKONDA
+   9to10        : 340
+   11to12       : 81
+   Duplicates   : 47
+   Others       : 1066
+   District Total : 1534
+
+DISTRICT: HYDERABAD
+   9to10        : 1491
+   11to12       : 285
+   Duplicates   : 93
+   Others       : 3201
+   District Total : 5070
+
+DISTRICT: JAGTIAL
+   9to10        : 324
+   11to12       : 35
+   Duplicates   : 37
+   Others       : 1269
+   District Total : 1665
+
+DISTRICT: JANGAON
+   9to10        : 167
+   11to12       : 20
+   Duplicates   : 28
+   Others       : 686
+   District Total : 901
+
+DISTRICT: JAYASHANKAR BHUPALAPALLY
+   9to10        : 105
+   11to12       : 8
+   Duplicates   : 28
+   Others       : 652
+   District Total : 793
+
+DISTRICT: JOGULAMBA GADWAL
+   9to10        : 157
+   11to12       : 22
+   Duplicates   : 20
+   Others       : 591
+   District Total : 790
+
+DISTRICT: KAMAREDDY
+   9to10        : 274
+   11to12       : 38
+   Duplicates   : 48
+   Others       : 1269
+   District Total : 1629
+
+DISTRICT: KARIMNAGAR
+   9to10        : 347
+   11to12       : 61
+   Duplicates   : 50
+   Others       : 1308
+   District Total : 1766
+
+DISTRICT: KHAMMAM
+   9to10        : 396
+   11to12       : 75
+   Duplicates   : 59
+   Others       : 1760
+   District Total : 2290
+
+DISTRICT: KUMURAM BHEEM ASIFABAD
+   9to10        : 138
+   11to12       : 17
+   Duplicates   : 33
+   Others       : 1296
+   District Total : 1484
+
+DISTRICT: MAHABUBABAD
+   9to10        : 191
+   11to12       : 27
+   Duplicates   : 40
+   Others       : 1428
+   District Total : 1686
+
+DISTRICT: MAHABUBNAGAR
+   9to10        : 283
+   11to12       : 50
+   Duplicates   : 31
+   Others       : 1269
+   District Total : 1633
+
+DISTRICT: MANCHERIAL
+   9to10        : 244
+   11to12       : 28
+   Duplicates   : 34
+   Others       : 1347
+   District Total : 1653
+
+DISTRICT: MEDAK
+   9to10        : 203
+   11to12       : 29
+   Duplicates   : 36
+   Others       : 1081
+   District Total : 1349
+
+DISTRICT: MEDCHAL MALKAJGIRI
+   9to10        : 1053
+   11to12       : 196
+   Duplicates   : 59
+   Others       : 2407
+   District Total : 3715
+
+DISTRICT: MULUGU
+   9to10        : 91
+   11to12       : 12
+   Duplicates   : 21
+   Others       : 635
+   District Total : 759
+
+DISTRICT: NAGARKURNOOL
+   9to10        : 236
+   11to12       : 39
+   Duplicates   : 34
+   Others       : 1172
+   District Total : 1481
+
+DISTRICT: NALGONDA
+   9to10        : 473
+   11to12       : 57
+   Duplicates   : 70
+   Others       : 2370
+   District Total : 2970
+
+DISTRICT: NARAYANAPET
+   9to10        : 129
+   11to12       : 16
+   Duplicates   : 22
+   Others       : 705
+   District Total : 872
+
+DISTRICT: NIRMAL
+   9to10        : 214
+   11to12       : 31
+   Duplicates   : 32
+   Others       : 1127
+   District Total : 1404
+
+DISTRICT: NIZAMABAD
+   9to10        : 514
+   11to12       : 66
+   Duplicates   : 65
+   Others       : 1954
+   District Total : 2599
+
+DISTRICT: PEDDAPALLI
+   9to10        : 63
+   11to12       : 17
+   Duplicates   : 18
+   Others       : 1177
+   District Total : 1275
+
+DISTRICT: RAJANNA SIRICILLA
+   9to10        : 90
+   11to12       : 1
+   Duplicates   : 0
+   Others       : 837
+   District Total : 928
+
+DISTRICT: RANGAREDDY
+   9to10        : 1092
+   11to12       : 211
+   Duplicates   : 115
+   Others       : 3441
+   District Total : 4859
+
+DISTRICT: SANGAREDDY
+   9to10        : 462
+   11to12       : 62
+   Duplicates   : 69
+   Others       : 1881
+   District Total : 2474
+
+DISTRICT: SIDDIPET
+   9to10        : 367
+   11to12       : 46
+   Duplicates   : 56
+   Others       : 1298
+   District Total : 1767
+
+DISTRICT: SURYAPET
+   9to10        : 349
+   11to12       : 34
+   Duplicates   : 38
+   Others       : 1448
+   District Total : 1869
+
+DISTRICT: VIKARABAD
+   9to10        : 283
+   11to12       : 31
+   Duplicates   : 45
+   Others       : 1326
+   District Total : 1685
+
+DISTRICT: WANAPARTHY
+   9to10        : 181
+   11to12       : 34
+   Duplicates   : 17
+   Others       : 733
+   District Total : 965
+
+DISTRICT: WARANGAL
+   9to10        : 310
+   11to12       : 33
+   Duplicates   : 33
+   Others       : 1251
+   District Total : 1627
+
+DISTRICT: YADADRI BHUVANAGIRI
+   9to10        : 263
+   11to12       : 33
+   Duplicates   : 31
+   Others       : 1026
+   District Total : 1353
+
+STATE TOTAL (TELANGANA) : 60824
+
+--------------------------------------------------
+STATE: TRIPURA
+--------------------------------------------------
+
+DISTRICT: DHALAI
+   9to10        : 67
+   11to12       : 0
+   Duplicates   : 43
+   Others       : 816
+   District Total : 926
+
+DISTRICT: GOMATI
+   9to10        : 84
+   11to12       : 0
+   Duplicates   : 58
+   Others       : 519
+   District Total : 661
+
+DISTRICT: KHOWAI
+   9to10        : 75
+   11to12       : 0
+   Duplicates   : 45
+   Others       : 418
+   District Total : 538
+
+DISTRICT: NORTH TRIPURA
+   9to10        : 67
+   11to12       : 0
+   Duplicates   : 62
+   Others       : 429
+   District Total : 558
+
+DISTRICT: SEPAHIJALA
+   9to10        : 109
+   11to12       : 0
+   Duplicates   : 83
+   Others       : 504
+   District Total : 696
+
+DISTRICT: SOUTH TRIPURA
+   9to10        : 99
+   11to12       : 0
+   Duplicates   : 78
+   Others       : 527
+   District Total : 704
+
+DISTRICT: UNAKOTI
+   9to10        : 62
+   11to12       : 0
+   Duplicates   : 38
+   Others       : 299
+   District Total : 399
+
+DISTRICT: WEST TRIPURA
+   9to10        : 98
+   11to12       : 0
+   Duplicates   : 142
+   Others       : 510
+   District Total : 750
+
+STATE TOTAL (TRIPURA) : 5232
+
+--------------------------------------------------
+STATE: UTTAR PRADESH
+--------------------------------------------------
+
+DISTRICT: AGRA
+   9to10        : 371
+   11to12       : 0
+   Duplicates   : 735
+   Others       : 5766
+   District Total : 6872
+
+DISTRICT: ALIGARH
+   9to10        : 281
+   11to12       : 0
+   Duplicates   : 631
+   Others       : 4713
+   District Total : 5625
+
+DISTRICT: AMBEDKAR NAGAR
+   9to10        : 124
+   11to12       : 0
+   Duplicates   : 353
+   Others       : 4131
+   District Total : 4608
+
+DISTRICT: AMETHI - CSM NAGAR
+   9to10        : 71
+   11to12       : 0
+   Duplicates   : 221
+   Others       : 2728
+   District Total : 3020
+
+DISTRICT: AURAIYA
+   9to10        : 89
+   11to12       : 0
+   Duplicates   : 221
+   Others       : 2604
+   District Total : 2914
+
+DISTRICT: AZAMGARH
+   9to10        : 313
+   11to12       : 0
+   Duplicates   : 554
+   Others       : 6650
+   District Total : 7517
+
+DISTRICT: BAGHPAT
+   9to10        : 46
+   11to12       : 0
+   Duplicates   : 173
+   Others       : 1321
+   District Total : 1540
+
+DISTRICT: BAHRAICH
+   9to10        : 176
+   11to12       : 0
+   Duplicates   : 207
+   Others       : 4674
+   District Total : 5057
+
+DISTRICT: BALLIA
+   9to10        : 219
+   11to12       : 0
+   Duplicates   : 453
+   Others       : 4558
+   District Total : 5230
+
+DISTRICT: BALRAMPUR
+   9to10        : 102
+   11to12       : 0
+   Duplicates   : 124
+   Others       : 3547
+   District Total : 3773
+
+DISTRICT: BANDA
+   9to10        : 72
+   11to12       : 0
+   Duplicates   : 140
+   Others       : 2610
+   District Total : 2822
+
+DISTRICT: BARABANKI
+   9to10        : 135
+   11to12       : 0
+   Duplicates   : 264
+   Others       : 4588
+   District Total : 4987
+
+DISTRICT: BAREILLY
+   9to10        : 243
+   11to12       : 0
+   Duplicates   : 382
+   Others       : 5632
+   District Total : 6257
+
+DISTRICT: BASTI
+   9to10        : 157
+   11to12       : 0
+   Duplicates   : 322
+   Others       : 3895
+   District Total : 4374
+
+DISTRICT: BHADOI
+   9to10        : 99
+   11to12       : 0
+   Duplicates   : 164
+   Others       : 2038
+   District Total : 2301
+
+DISTRICT: BIJNOR
+   9to10        : 199
+   11to12       : 0
+   Duplicates   : 414
+   Others       : 5758
+   District Total : 6371
+
+DISTRICT: BUDAUN
+   9to10        : 157
+   11to12       : 0
+   Duplicates   : 217
+   Others       : 3937
+   District Total : 4311
+
+DISTRICT: BULANDSHAHR
+   9to10        : 147
+   11to12       : 0
+   Duplicates   : 395
+   Others       : 4639
+   District Total : 5181
+
+DISTRICT: CHANDAULI
+   9to10        : 131
+   11to12       : 0
+   Duplicates   : 195
+   Others       : 2258
+   District Total : 2584
+
+DISTRICT: CHITRAKOOT
+   9to10        : 39
+   11to12       : 0
+   Duplicates   : 101
+   Others       : 1808
+   District Total : 1948
+
+DISTRICT: DEORIA
+   9to10        : 257
+   11to12       : 0
+   Duplicates   : 398
+   Others       : 4761
+   District Total : 5416
+
+DISTRICT: ETAH
+   9to10        : 253
+   11to12       : 0
+   Duplicates   : 314
+   Others       : 3291
+   District Total : 3858
+
+DISTRICT: ETAWAH
+   9to10        : 103
+   11to12       : 0
+   Duplicates   : 223
+   Others       : 3102
+   District Total : 3428
+
+DISTRICT: FAIZABAD
+   9to10        : 121
+   11to12       : 3
+   Duplicates   : 421
+   Others       : 3890
+   District Total : 4435
+
+DISTRICT: FARRUKHABAD
+   9to10        : 151
+   11to12       : 1
+   Duplicates   : 238
+   Others       : 3173
+   District Total : 3563
+
+DISTRICT: FATEHPUR
+   9to10        : 182
+   11to12       : 0
+   Duplicates   : 334
+   Others       : 4262
+   District Total : 4778
+
+DISTRICT: FIROZABAD
+   9to10        : 215
+   11to12       : 0
+   Duplicates   : 411
+   Others       : 3780
+   District Total : 4406
+
+DISTRICT: GAUTAM BUDDHA NAGAR
+   9to10        : 66
+   11to12       : 0
+   Duplicates   : 322
+   Others       : 1969
+   District Total : 2357
+
+DISTRICT: GHAZIABAD
+   9to10        : 98
+   11to12       : 0
+   Duplicates   : 376
+   Others       : 2889
+   District Total : 3363
+
+DISTRICT: GHAZIPUR
+   9to10        : 367
+   11to12       : 0
+   Duplicates   : 643
+   Others       : 6238
+   District Total : 7248
+
+DISTRICT: GONDA
+   9to10        : 198
+   11to12       : 1
+   Duplicates   : 387
+   Others       : 5306
+   District Total : 5892
+
+DISTRICT: GORAKHPUR
+   9to10        : 226
+   11to12       : 0
+   Duplicates   : 505
+   Others       : 5788
+   District Total : 6519
+
+DISTRICT: HAMIRPUR (U.P.)
+   9to10        : 52
+   11to12       : 0
+   Duplicates   : 126
+   Others       : 1985
+   District Total : 2163
+
+DISTRICT: HAPUR (PANCHSHEEL NAGAR)
+   9to10        : 37
+   11to12       : 0
+   Duplicates   : 138
+   Others       : 1498
+   District Total : 1673
+
+DISTRICT: HARDOI
+   9to10        : 273
+   11to12       : 3
+   Duplicates   : 389
+   Others       : 5809
+   District Total : 6474
+
+DISTRICT: HATHRAS
+   9to10        : 121
+   11to12       : 0
+   Duplicates   : 265
+   Others       : 2533
+   District Total : 2919
+
+DISTRICT: JALAUN
+   9to10        : 74
+   11to12       : 0
+   Duplicates   : 205
+   Others       : 2865
+   District Total : 3144
+
+DISTRICT: JAUNPUR
+   9to10        : 230
+   11to12       : 3
+   Duplicates   : 627
+   Others       : 6430
+   District Total : 7290
+
+DISTRICT: JHANSI
+   9to10        : 90
+   11to12       : 0
+   Duplicates   : 220
+   Others       : 3227
+   District Total : 3537
+
+DISTRICT: JYOTIBA PHULE NAGAR (AMROHA)
+   9to10        : 154
+   11to12       : 0
+   Duplicates   : 323
+   Others       : 3665
+   District Total : 4142
+
+DISTRICT: KANNAUJ
+   9to10        : 188
+   11to12       : 0
+   Duplicates   : 309
+   Others       : 2916
+   District Total : 3413
+
+DISTRICT: KANPUR DEHAT
+   9to10        : 104
+   11to12       : 0
+   Duplicates   : 250
+   Others       : 3046
+   District Total : 3400
+
+DISTRICT: KANPUR NAGAR
+   9to10        : 273
+   11to12       : 0
+   Duplicates   : 671
+   Others       : 5512
+   District Total : 6456
+
+DISTRICT: KANSHIRAM NAGAR
+   9to10        : 127
+   11to12       : 0
+   Duplicates   : 177
+   Others       : 2481
+   District Total : 2785
+
+DISTRICT: KAUSHAMBI
+   9to10        : 177
+   11to12       : 0
+   Duplicates   : 220
+   Others       : 2348
+   District Total : 2745
+
+DISTRICT: KHERI
+   9to10        : 121
+   11to12       : 0
+   Duplicates   : 277
+   Others       : 5325
+   District Total : 5723
+
+DISTRICT: KUSHINAGAR
+   9to10        : 196
+   11to12       : 0
+   Duplicates   : 316
+   Others       : 5381
+   District Total : 5893
+
+DISTRICT: LALITPUR
+   9to10        : 55
+   11to12       : 0
+   Duplicates   : 82
+   Others       : 2106
+   District Total : 2243
+
+DISTRICT: LUCKNOW
+   9to10        : 335
+   11to12       : 1
+   Duplicates   : 791
+   Others       : 5364
+   District Total : 6491
+
+DISTRICT: MAHARAJGANJ
+   9to10        : 168
+   11to12       : 1
+   Duplicates   : 232
+   Others       : 3849
+   District Total : 4250
+
+DISTRICT: MAHOBA
+   9to10        : 53
+   11to12       : 0
+   Duplicates   : 74
+   Others       : 1486
+   District Total : 1613
+
+DISTRICT: MAINPURI
+   9to10        : 164
+   11to12       : 0
+   Duplicates   : 358
+   Others       : 3820
+   District Total : 4342
+
+DISTRICT: MATHURA
+   9to10        : 187
+   11to12       : 0
+   Duplicates   : 461
+   Others       : 3805
+   District Total : 4453
+
+DISTRICT: MAU
+   9to10        : 236
+   11to12       : 0
+   Duplicates   : 352
+   Others       : 3097
+   District Total : 3685
+
+DISTRICT: MEERUT
+   9to10        : 141
+   11to12       : 0
+   Duplicates   : 456
+   Others       : 3505
+   District Total : 4102
+
+DISTRICT: MIRZAPUR
+   9to10        : 143
+   11to12       : 0
+   Duplicates   : 234
+   Others       : 3768
+   District Total : 4145
+
+DISTRICT: MORADABAD
+   9to10        : 169
+   11to12       : 0
+   Duplicates   : 433
+   Others       : 4688
+   District Total : 5290
+
+DISTRICT: MUZAFFARNAGAR
+   9to10        : 97
+   11to12       : 0
+   Duplicates   : 309
+   Others       : 3257
+   District Total : 3663
+
+DISTRICT: PILIBHIT
+   9to10        : 81
+   11to12       : 0
+   Duplicates   : 156
+   Others       : 2981
+   District Total : 3218
+
+DISTRICT: PRATAPGARH
+   9to10        : 239
+   11to12       : 0
+   Duplicates   : 535
+   Others       : 5134
+   District Total : 5908
+
+DISTRICT: PRAYAGRAJ
+   9to10        : 393
+   11to12       : 1
+   Duplicates   : 909
+   Others       : 6536
+   District Total : 7839
+
+DISTRICT: RAE BARELI
+   9to10        : 133
+   11to12       : 0
+   Duplicates   : 292
+   Others       : 3874
+   District Total : 4299
+
+DISTRICT: RAMPUR
+   9to10        : 87
+   11to12       : 1
+   Duplicates   : 198
+   Others       : 3714
+   District Total : 4000
+
+DISTRICT: SAHARANPUR
+   9to10        : 109
+   11to12       : 0
+   Duplicates   : 347
+   Others       : 5160
+   District Total : 5616
+
+DISTRICT: SAMBHAL (BHIM NAGAR)
+   9to10        : 90
+   11to12       : 0
+   Duplicates   : 195
+   Others       : 2666
+   District Total : 2951
+
+DISTRICT: SANT KABIR NAGAR
+   9to10        : 180
+   11to12       : 0
+   Duplicates   : 209
+   Others       : 2572
+   District Total : 2961
+
+DISTRICT: SHAHJAHANPUR
+   9to10        : 198
+   11to12       : 1
+   Duplicates   : 271
+   Others       : 4649
+   District Total : 5119
+
+DISTRICT: SHAMLI (PRABUDH NAGAR)
+   9to10        : 32
+   11to12       : 0
+   Duplicates   : 122
+   Others       : 1606
+   District Total : 1760
+
+DISTRICT: SHRAWASTI
+   9to10        : 61
+   11to12       : 0
+   Duplicates   : 79
+   Others       : 1727
+   District Total : 1867
+
+DISTRICT: SIDDHARTHNAGAR
+   9to10        : 119
+   11to12       : 0
+   Duplicates   : 191
+   Others       : 3905
+   District Total : 4215
+
+DISTRICT: SITAPUR
+   9to10        : 243
+   11to12       : 0
+   Duplicates   : 371
+   Others       : 6750
+   District Total : 7364
+
+DISTRICT: SONBHADRA
+   9to10        : 95
+   11to12       : 0
+   Duplicates   : 159
+   Others       : 3065
+   District Total : 3319
+
+DISTRICT: SULTANPUR
+   9to10        : 143
+   11to12       : 0
+   Duplicates   : 294
+   Others       : 3728
+   District Total : 4165
+
+DISTRICT: UNNAO
+   9to10        : 153
+   11to12       : 0
+   Duplicates   : 307
+   Others       : 5152
+   District Total : 5612
+
+DISTRICT: VARANASI
+   9to10        : 180
+   11to12       : 0
+   Duplicates   : 505
+   Others       : 3416
+   District Total : 4101
+
+STATE TOTAL (UTTAR PRADESH) : 322903
+
+--------------------------------------------------
+STATE: UTTARAKHAND
+--------------------------------------------------
+
+DISTRICT: ALMORA
+   9to10        : 120
+   11to12       : 0
+   Duplicates   : 231
+   Others       : 1933
+   District Total : 2284
+
+DISTRICT: BAGESHWAR
+   9to10        : 42
+   11to12       : 0
+   Duplicates   : 86
+   Others       : 866
+   District Total : 994
+
+DISTRICT: CHAMOLI
+   9to10        : 102
+   11to12       : 4
+   Duplicates   : 158
+   Others       : 1531
+   District Total : 1795
+
+DISTRICT: CHAMPAWAT
+   9to10        : 50
+   11to12       : 0
+   Duplicates   : 93
+   Others       : 729
+   District Total : 872
+
+DISTRICT: DEHRADUN
+   9to10        : 167
+   11to12       : 2
+   Duplicates   : 438
+   Others       : 2326
+   District Total : 2933
+
+DISTRICT: HARDWAR
+   9to10        : 146
+   11to12       : 6
+   Duplicates   : 256
+   Others       : 2435
+   District Total : 2843
+
+DISTRICT: NAINITAL
+   9to10        : 107
+   11to12       : 0
+   Duplicates   : 265
+   Others       : 1781
+   District Total : 2153
+
+DISTRICT: PAURI
+   9to10        : 138
+   11to12       : 0
+   Duplicates   : 298
+   Others       : 2298
+   District Total : 2734
+
+DISTRICT: PITHORAGARH
+   9to10        : 107
+   11to12       : 0
+   Duplicates   : 172
+   Others       : 1732
+   District Total : 2011
+
+DISTRICT: RUDRAPRAYAG
+   9to10        : 44
+   11to12       : 0
+   Duplicates   : 109
+   Others       : 885
+   District Total : 1038
+
+DISTRICT: TEHRI GARHWAL
+   9to10        : 125
+   11to12       : 0
+   Duplicates   : 246
+   Others       : 2223
+   District Total : 2594
+
+DISTRICT: UDHAM SINGH NAGAR
+   9to10        : 165
+   11to12       : 6
+   Duplicates   : 260
+   Others       : 2166
+   District Total : 2597
+
+DISTRICT: UTTARKASHI
+   9to10        : 67
+   11to12       : 0
+   Duplicates   : 96
+   Others       : 1282
+   District Total : 1445
+
+STATE TOTAL (UTTARAKHAND) : 26293
+
+--------------------------------------------------
+STATE: WEST BENGAL
+--------------------------------------------------
+
+DISTRICT: ALIPURDUAR
+   9to10        : 41
+   11to12       : 0
+   Duplicates   : 122
+   Others       : 1908
+   District Total : 2071
+
+DISTRICT: BANKURA
+   9to10        : 182
+   11to12       : 0
+   Duplicates   : 331
+   Others       : 4813
+   District Total : 5326
+
+DISTRICT: BIRBHUM
+   9to10        : 159
+   11to12       : 1
+   Duplicates   : 268
+   Others       : 3927
+   District Total : 4355
+
+DISTRICT: COOCHBEHAR
+   9to10        : 67
+   11to12       : 0
+   Duplicates   : 225
+   Others       : 3647
+   District Total : 3939
+
+DISTRICT: DAKSHIN DINAJPUR
+   9to10        : 50
+   11to12       : 0
+   Duplicates   : 134
+   Others       : 2376
+   District Total : 2560
+
+DISTRICT: DARJILING
+   9to10        : 71
+   11to12       : 1
+   Duplicates   : 87
+   Others       : 1180
+   District Total : 1339
+
+DISTRICT: HOOGHLY
+   9to10        : 242
+   11to12       : 3
+   Duplicates   : 486
+   Others       : 4130
+   District Total : 4861
+
+DISTRICT: HOWRAH
+   9to10        : 188
+   11to12       : 0
+   Duplicates   : 386
+   Others       : 3216
+   District Total : 3790
+
+DISTRICT: JALPAIGURI
+   9to10        : 51
+   11to12       : 0
+   Duplicates   : 185
+   Others       : 2698
+   District Total : 2934
+
+DISTRICT: JHARGRAM
+   9to10        : 15
+   11to12       : 0
+   Duplicates   : 151
+   Others       : 2370
+   District Total : 2536
+
+DISTRICT: KALIMPONG
+   9to10        : 21
+   11to12       : 0
+   Duplicates   : 39
+   Others       : 514
+   District Total : 574
+
+DISTRICT: KOLKATA
+   9to10        : 287
+   11to12       : 3
+   Duplicates   : 424
+   Others       : 2169
+   District Total : 2883
+
+DISTRICT: MALDAH
+   9to10        : 114
+   11to12       : 0
+   Duplicates   : 293
+   Others       : 4687
+   District Total : 5094
+
+DISTRICT: MURSHIDABAD
+   9to10        : 156
+   11to12       : 1
+   Duplicates   : 429
+   Others       : 6796
+   District Total : 7382
+
+DISTRICT: NADIA
+   9to10        : 100
+   11to12       : 1
+   Duplicates   : 403
+   Others       : 4180
+   District Total : 4684
+
+DISTRICT: NORTH TWENTY FOUR PARGANAS
+   9to10        : 314
+   11to12       : 1
+   Duplicates   : 752
+   Others       : 6585
+   District Total : 7652
+
+DISTRICT: PASCHIM BARDHAMAN
+   9to10        : 80
+   11to12       : 2
+   Duplicates   : 233
+   Others       : 1787
+   District Total : 2102
+
+DISTRICT: PASCHIM MEDINIPUR
+   9to10        : 181
+   11to12       : 2
+   Duplicates   : 472
+   Others       : 6688
+   District Total : 7343
+
+DISTRICT: PURBA BARDHAMAN
+   9to10        : 225
+   11to12       : 0
+   Duplicates   : 392
+   Others       : 4526
+   District Total : 5143
+
+DISTRICT: PURBA MEDINIPUR
+   9to10        : 212
+   11to12       : 0
+   Duplicates   : 499
+   Others       : 6156
+   District Total : 6867
+
+DISTRICT: PURULIYA
+   9to10        : 107
+   11to12       : 2
+   Duplicates   : 288
+   Others       : 4748
+   District Total : 5145
+
+DISTRICT: SILIGURI
+   9to10        : 42
+   11to12       : 1
+   Duplicates   : 103
+   Others       : 1022
+   District Total : 1168
+
+DISTRICT: SOUTH TWENTY FOUR PARGANAS
+   9to10        : 311
+   11to12       : 2
+   Duplicates   : 627
+   Others       : 6669
+   District Total : 7609
+
+DISTRICT: UTTAR DINAJPUR
+   9to10        : 48
+   11to12       : 0
+   Duplicates   : 188
+   Others       : 3234
+   District Total : 3470
+
+STATE TOTAL (WEST BENGAL) : 100827
+
+==================================================
+GRAND TOTAL (ALL STATES) : 1726449
+==================================================
